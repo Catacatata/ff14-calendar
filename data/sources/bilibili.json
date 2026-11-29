@@ -4,28 +4,39 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-11-29T02:11:28.794808+00:00",
+    "last_attempt_at": "2026-11-29T02:23:36.735394+00:00",
     "last_success_at": "2026-11-28T07:57:27.122890+00:00",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "used_cache": true,
     "errors": [
       {
         "stage": "feed",
         "error_type": "SourceError",
-        "reason": "动态列表为空或结构异常，保留已有记录"
+        "reason": "动态列表为空或结构异常，保留已有记录",
+        "diagnostic": {
+          "response_type": "object",
+          "present_fields": [
+            "items",
+            "has_more",
+            "offset"
+          ],
+          "items_type": "array",
+          "item_count": 0,
+          "has_more": false
+        }
       }
     ],
     "unresolved_error_count": 0,
     "content_complete": true,
-    "coverage_complete": false,
-    "pages_fetched": 0,
-    "feed_requests": 1,
+    "coverage_complete": true,
+    "pages_fetched": 1,
+    "feed_requests": 2,
     "details_attempted": 0,
-    "seen_count": 0,
+    "seen_count": 13,
     "new_count": 0,
     "stop_reason": "feed_error",
-    "scan_incomplete": true,
-    "scan_backlog": 1,
+    "scan_incomplete": false,
+    "scan_backlog": 0,
     "coverage_scope": "since_initial_recent_window",
     "initial_history_limited": false,
     "pending_count": 0,
@@ -48,7 +59,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -72,7 +83,7 @@
       },
       "feed_hash": "412c8a7d4561c622d27bf3b4c28ddfe42a0aaeb1db1dfe8d69fa847629823fa5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -117,7 +128,7 @@
       },
       "feed_hash": "1386a1318e1491dd25eca3ad108bdaa978a0e9d412ab5de471950fa1034a8002",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -163,7 +174,7 @@
       },
       "feed_hash": "5427a626a825930ad1e81c7d128ba07226d78ee8cc180398059bf519d94fbcf4",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -209,7 +220,7 @@
       },
       "feed_hash": "6b0691cf700315619f7ba105ab004159420c4397ce0a5b29c284f11ecf6c7e55",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -252,7 +263,7 @@
       },
       "feed_hash": "6eff657a4577bc444661f9f5a40a66ed4d0671b5b627227e39945147596f6dce",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -299,7 +310,7 @@
       },
       "feed_hash": "9ef756677830f17861027b8cd0c2d4c941b72573455f2083c70d0da76a1ca711",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -338,7 +349,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "unsupported"
     },
     "1271222882734702616": {
@@ -363,7 +374,7 @@
       },
       "feed_hash": "2e15fc46d461b69225e11ae9412a85592bf5aff16ac94fb0c145f01f799787df",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -404,7 +415,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "unsupported"
     },
     "1271215753052291081": {
@@ -428,7 +439,7 @@
       },
       "feed_hash": "9487139cb9ab4ebea9870a516cf7e97867719322c8ad0e7bbe6905a298819fc9",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -467,7 +478,7 @@
       },
       "feed_hash": "62be0b45530604eb95f7d92e7ab3c842035d3a41821680eab8a7b799f61398c5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -505,7 +516,7 @@
       },
       "feed_hash": "b1a43bca646a83e0b1ec3d0c621e1faf14a73360b62fbdb7a284f682aba49636",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-28T07:57:27.122890+00:00",
+      "last_seen_at": "2026-11-29T02:23:36.735394+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-28T07:57:27.122890+00:00",
       "content": {
@@ -1808,60 +1819,5 @@
       "detail_feed_hash": "6573bfb967b081395f6554eb3d62e119fa21af404f0dd307c39f7f7b3c3691fd"
     }
   },
-  "scan_queue": [
-    {
-      "offset": "",
-      "boundary_ids": [
-        "1264885456619700246",
-        "1265190734297825303",
-        "1265193624826544152",
-        "1265194187412733971",
-        "1265195909710348304",
-        "1265201879692869640",
-        "1265207647833948161",
-        "1265208270604206102",
-        "1265210323613253651",
-        "1265210448204005393",
-        "1265210929248731136",
-        "1265211646448500770",
-        "1265212831865765893",
-        "1265213330115526661",
-        "1265214923560976387",
-        "1265216199165214757",
-        "1265216478324457489",
-        "1265218582839558149",
-        "1265218952229814277",
-        "1265219274359701540",
-        "1265219587858759696",
-        "1265221804078661636",
-        "1265223754006396951",
-        "1265252710678003712",
-        "1265345456181870597",
-        "1265358298128842769",
-        "1266023013023744000",
-        "1266784034002829316",
-        "1266789321112813576",
-        "1266791846553583656",
-        "1267101260311429200",
-        "1267167544501862451",
-        "1267534334754029605",
-        "1267543319816175635",
-        "1268121688695898119",
-        "1268911490237202441",
-        "1269362298601865237",
-        "1269447085541818368",
-        "1271215753052291081",
-        "1271221491128598553",
-        "1271222882734702616",
-        "1271245147819999440",
-        "1271572570361036824",
-        "1271609580116246536",
-        "1273409701834391558",
-        "1273813439445204998",
-        "1274198612158447624",
-        "1275361581928022049"
-      ],
-      "started_at": "2026-11-29T02:11:28.794808+00:00"
-    }
-  ]
+  "scan_queue": []
 }

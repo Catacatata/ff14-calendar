@@ -68,17 +68,38 @@ async def run(args):
     # In news-only mode this cache is optional discovery input, never a write target.
     bili_cache = read("bilibili", "bilibili.json")
     if args.source in ("all", "bilibili") and bili_cache is not None:
-        try:
-            client = bilibili.BilibiliClient(auth=args.auth)
-        except Exception as error:
-            bili_cache = finish_status(bili_cache, now, [{"stage": "setup", **safe_error(error)}])
+        async def try_collect(auth_mode):
+            c = bilibili.BilibiliClient(auth=auth_mode)
+            return await bilibili.collect(copy.deepcopy(bili_cache), c, now,
+                                          max_pages=args.max_pages,
+                                          max_details=args.max_details, budget_seconds=180)
+
+        collected = None
+        # 如果配置了凭据，先尝试凭据模式；若凭据返回空/受阻，自动回退到匿名公开模式
+        if args.auth == "authenticated":
+            try:
+                result = await try_collect("authenticated")
+                # 检查第一阶段 feed 是否被凭据限制返回了空数据或风控
+                status = result.get("status") or {}
+                first_feed_empty = any(err.get("stage") == "feed" for err in status.get("errors", []))
+                if first_feed_empty and not result.get("items"):
+                    print("B站凭据模式未能获取动态，尝试切换为匿名公开访客模式...")
+                    collected = await try_collect("anonymous")
+                else:
+                    collected = result
+            except Exception as auth_err:
+                print("B站凭据初始化或采集异常，尝试切换为匿名公开访客模式...")
+                try:
+                    collected = await try_collect("anonymous")
+                except Exception as anon_err:
+                    collected = finish_status(bili_cache, now, [{"stage": "collect", **safe_error(anon_err)}])
         else:
             try:
-                bili_cache = await bilibili.collect(copy.deepcopy(bili_cache), client, now,
-                                                    max_pages=args.max_pages,
-                                                    max_details=args.max_details, budget_seconds=180)
+                collected = await try_collect(args.auth)
             except Exception as error:
-                bili_cache = finish_status(bili_cache, now, [{"stage": "collect", **safe_error(error)}])
+                collected = finish_status(bili_cache, now, [{"stage": "collect", **safe_error(error)}])
+
+        bili_cache = collected
         save("bilibili", "bilibili.json", bili_cache)
 
     if args.source in ("all", "official-news"):

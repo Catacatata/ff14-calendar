@@ -146,7 +146,7 @@ class BiliCollectorTests(unittest.IsolatedAsyncioTestCase):
             {"items": [feed_item(1)], "has_more": True, "offset": "page2"},
             {"items": [], "has_more": False, "offset": ""},
         ])
-        result = await bilibili.collect(cache, client, NOW, max_pages=2, max_details=0)
+        result = await bilibili.collect(cache, client, NOW, max_pages=2, max_details=1)
         self.assertEqual(result["status"]["outcome"], "ok")
         self.assertEqual(result["status"]["stop_reason"], "end_of_feed")
         self.assertEqual(len(result["status"]["errors"]), 0)

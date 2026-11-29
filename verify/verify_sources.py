@@ -140,6 +140,17 @@ class ParserTests(unittest.TestCase):
 
 
 class BiliCollectorTests(unittest.IsolatedAsyncioTestCase):
+    async def test_paginated_empty_items_with_no_more_is_normal_end(self):
+        cache = new_cache("bilibili")
+        client = FakeBili([
+            {"items": [feed_item(1)], "has_more": True, "offset": "page2"},
+            {"items": [], "has_more": False, "offset": ""},
+        ])
+        result = await bilibili.collect(cache, client, NOW, max_pages=2, max_details=0)
+        self.assertEqual(result["status"]["outcome"], "ok")
+        self.assertEqual(result["status"]["stop_reason"], "end_of_feed")
+        self.assertEqual(len(result["status"]["errors"]), 0)
+
     async def test_invalid_feed_diagnostic_is_safe_and_preserves_cache(self):
         cache = new_cache("bilibili")
         cache["items"]["1"] = bilibili.parse_feed_item(feed_item(1))

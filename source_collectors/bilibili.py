@@ -216,7 +216,12 @@ async def collect(cache, client, now, max_pages=4, max_details=20, budget_second
                 attempts += 1
                 data = await request(client.feed(offset))
                 rows = data.get("items") if isinstance(data, dict) else None
-                if not isinstance(rows, list) or not rows:
+                if not isinstance(rows, list):
+                    diagnostic = feed_diagnostic(data)
+                    raise SourceError("动态列表结构异常，保留已有记录")
+                if not rows:
+                    if offset and not data.get("has_more"):
+                        return True, "end_of_feed"
                     diagnostic = feed_diagnostic(data)
                     raise SourceError("动态列表为空或结构异常，保留已有记录")
                 parsed = [parse_feed_item(item) for item in rows]

@@ -150,7 +150,7 @@ https://actff1.web.sdo.com/project/20261118mogmog/59xh7egc29ya/index.html
 因此后续日期解析应去重相同时间范围，而不是把每次出现当作不同事件；
 无需依靠 OCR。专题页采集尚未泛化接入，本阶段仅保存正文中的专题链接。
 
-真实公开接口响应保存在 `tests/fixtures/official_news_395921.json`，包含取样 URL、时间和用途。
+真实公开接口响应保存在 `verify/fixtures/official_news_395921.json`，包含取样 URL、时间和用途。
 该 fixture 仅供解析回归，不是运行时日期补丁，不会为日历添加或纠正任何事件。
 本阶段不批量扫描新闻列表；新闻 ID 来自经官方作者校验的动态列表链接、正文链接及显式指定的调查样本。
 正文显示为“网页链接”等文字时，也提取富文本节点的 `jump_url`，不依赖裸 URL。
@@ -158,13 +158,13 @@ https://actff1.web.sdo.com/project/20261118mogmog/59xh7egc29ya/index.html
 
 ## Opus 真实样本与边界回归
 
-`tests/fixtures/bilibili_opus_1274198612158447624.json` 保存匿名读取的真实样本，
+`verify/fixtures/bilibili_opus_1274198612158447624.json` 保存匿名读取的真实样本，
 只选取公开正文/标题模块、原生 ID 和官方 UID；没有完整 API 响应、用户登录状态或凭据。
 真实样本中的新闻链接恰好是裸 URL，主题链接使用富文本 `rich.jump_url`。
 测试既检查该真实结构，也用相同节点形状构造“网页链接”显示名变体，明确区分真实样本与模拟变体。
 
-`tests/test_source_continuity.py` 覆盖扫描超限后多轮补齐、已有正文更新离开列表后重试、
-冷却不误报恢复、待补状态和真实正文结构；`tests/test_source_runner.py` 覆盖坏缓存隔离、
+`verify/verify_source_continuity.py` 覆盖扫描超限后多轮补齐、已有正文更新离开列表后重试、
+冷却不误报恢复、待补状态和真实正文结构；`verify/verify_source_runner.py` 覆盖坏缓存隔离、
 来源初始化/保存失败以及官方列表新闻链接发现。
 
 ## 尚未实施

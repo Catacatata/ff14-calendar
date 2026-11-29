@@ -6,7 +6,7 @@ import unittest
 
 from source_collectors import bilibili, official_news
 from source_collectors.common import new_cache, record_content
-from test_sources import FakeBili, feed_item, opus_payload, NOW, OLD, NEWS
+from verify_sources import FakeBili, feed_item, opus_payload, NOW, OLD, NEWS
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -157,7 +157,7 @@ class ContinuityTests(unittest.IsolatedAsyncioTestCase):
 
 class RealOpusTests(unittest.TestCase):
     def fixture(self):
-        return json.loads((ROOT / "tests/fixtures/bilibili_opus_1274198612158447624.json").read_text(encoding="utf-8"))["payload"]
+        return json.loads((ROOT / "verify/fixtures/bilibili_opus_1274198612158447624.json").read_text(encoding="utf-8"))["payload"]
 
     def test_real_public_opus_content_and_date(self):
         parsed = bilibili.parse_opus(self.fixture(), "1274198612158447624")
@@ -192,7 +192,7 @@ class RealOpusTests(unittest.TestCase):
         self.assertEqual(parsed["official_news_ids"], ["395921"])
 
     def test_news_failure_cooldown_preserves_failure_until_real_recovery(self):
-        fixture = json.loads((ROOT / "tests/fixtures/official_news_395921.json").read_text(encoding="utf-8"))["payload"]
+        fixture = json.loads((ROOT / "verify/fixtures/official_news_395921.json").read_text(encoding="utf-8"))["payload"]
         class Client:
             fail = True
             calls = 0

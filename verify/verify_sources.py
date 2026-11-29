@@ -124,7 +124,7 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(bilibili.parse_opus(payload, "10")["official_news_ids"], ["395921"])
 
     def test_real_official_news_fixture(self):
-        fixture = json.loads((ROOT / "tests/fixtures/official_news_395921.json").read_text(encoding="utf-8"))
+        fixture = json.loads((ROOT / "verify/fixtures/official_news_395921.json").read_text(encoding="utf-8"))
         result = official_news.parse_detail(fixture["payload"], "395921")
         self.assertIn("2026年12月1日16:00~2027年1月12日15:59", result["text"])
         self.assertIn("第2阶段", result["title"])
@@ -236,7 +236,7 @@ class NewsCollectorTests(unittest.TestCase):
         self.assertNotIn("private-cookie-value", json.dumps(state))
 
     def test_news_cached_record_is_not_fetched_again_in_same_day(self):
-        fixture = json.loads((ROOT / "tests/fixtures/official_news_395921.json").read_text(encoding="utf-8"))
+        fixture = json.loads((ROOT / "verify/fixtures/official_news_395921.json").read_text(encoding="utf-8"))
         class Client:
             calls = 0
             def detail(self, *args, **kwargs):

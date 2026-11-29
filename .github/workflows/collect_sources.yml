@@ -1,6 +1,11 @@
 name: Collect Official Sources (Shadow Only)
 
 on:
+  schedule:
+    # 每天北京时间 09:30 与 17:30 定时采集官方来源（UTC 01:30、09:30）
+    # 与主日历定时更新（UTC 02:17 = 北京时间 10:17）错开，且共用并发锁。
+    - cron: "30 1 * * *"
+    - cron: "30 9 * * *"
   workflow_dispatch:
 
 permissions:
@@ -36,8 +41,8 @@ jobs:
 
       - name: Test collectors and credential safety without network
         run: |
-          python -m unittest discover -s tests -p 'test_source*.py' -v
-          python -m unittest discover -s tests -p 'test_bilibili_credentials.py' -v
+          python -m unittest discover -s verify -p 'verify_source*.py' -v
+          python -m unittest discover -s verify -p 'verify_bilibili_credentials.py' -v
 
       - name: Collect public source content only
         id: collect

@@ -1,4 +1,4 @@
-name: Collect Official Sources (Shadow Only)
+name: 采集官方来源
 
 on:
   schedule:

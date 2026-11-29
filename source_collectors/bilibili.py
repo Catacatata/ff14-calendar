@@ -145,6 +145,45 @@ def due(last_attempt, now, hours):
         return True
 
 
+def feed_diagnostic(data):
+    """固定白名单结构摘要；绝不复制动态正文、任意字段名、Cookie 或异常正文。"""
+    def shape(value):
+        if value is None:
+            return "null"
+        if isinstance(value, dict):
+            return "object"
+        if isinstance(value, list):
+            return "array"
+        if isinstance(value, bool):
+            return "boolean"
+        if isinstance(value, (int, float)):
+            return "number"
+        if isinstance(value, str):
+            return "string"
+        return "other"
+
+    result = {"response_type": shape(data)}
+    if not isinstance(data, dict):
+        return result
+    result["present_fields"] = [key for key in ("items", "has_more", "offset", "code", "data", "message", "msg") if key in data]
+    result["items_type"] = shape(data.get("items"))
+    if isinstance(data.get("items"), list):
+        result["item_count"] = len(data["items"])
+    if type(data.get("has_more")) in (int, bool) and data["has_more"] in (0, 1):
+        result["has_more"] = bool(data["has_more"])
+    code = data.get("code")
+    if type(code) is int and -1000000 <= code <= 1000000:
+        result["api_code"] = code
+    nested = data.get("data")
+    if "data" in data:
+        result["data_type"] = shape(nested)
+    if isinstance(nested, dict):
+        result["data_has_items"] = "items" in nested
+        if isinstance(nested.get("items"), list):
+            result["data_item_count"] = len(nested["items"])
+    return result
+
+
 async def collect(cache, client, now, max_pages=4, max_details=20, budget_seconds=180):
     """有限最新页扫描 + 持久续扫队列；不因新缓存遮住原有扫描缺口。"""
     state = copy.deepcopy(cache)
@@ -172,11 +211,13 @@ async def collect(cache, client, now, max_pages=4, max_details=20, budget_second
         overlap_seen = False
         for index in range(limit):
             offset = job["offset"]
+            diagnostic = None
             try:
                 attempts += 1
                 data = await request(client.feed(offset))
                 rows = data.get("items") if isinstance(data, dict) else None
                 if not isinstance(rows, list) or not rows:
+                    diagnostic = feed_diagnostic(data)
                     raise SourceError("动态列表为空或结构异常，保留已有记录")
                 parsed = [parse_feed_item(item) for item in rows]
                 pages += 1
@@ -210,9 +251,11 @@ async def collect(cache, client, now, max_pages=4, max_details=20, budget_second
                 if "baseline_pages_left" in job:
                     job["baseline_pages_left"] -= 1
             except Exception as error:
-                errors.append({"stage": "feed", **safe_error(error)})
+                errors.append({"stage": "feed", **safe_error(error),
+                               **({"diagnostic": diagnostic} if diagnostic is not None else {})})
                 access_denied = (safe_error(error).get("http_status") in (401, 403, 412, 429)
-                                 or getattr(error, "code", None) == -101)
+                                 or getattr(error, "code", None) == -101
+                                 or (diagnostic or {}).get("api_code") in (-101, -352, -412, -509))
                 return False, "feed_error"
         return False, "page_limit"
 

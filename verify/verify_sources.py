@@ -140,6 +140,36 @@ class ParserTests(unittest.TestCase):
 
 
 class BiliCollectorTests(unittest.IsolatedAsyncioTestCase):
+    async def test_invalid_feed_diagnostic_is_safe_and_preserves_cache(self):
+        cache = new_cache("bilibili")
+        cache["items"]["1"] = bilibili.parse_feed_item(feed_item(1))
+        cache["status"] = {"outcome": "ok", "last_success_at": OLD}
+        before = copy.deepcopy(cache)
+        client = FakeBili([{"items": [], "has_more": 0, "code": -101,
+                            "message": "PRIVATE_COOKIE", "PRIVATE_KEY": "PRIVATE_BODY",
+                            "offset": "PRIVATE_CURSOR", "data": {"items": []}}])
+        result = await bilibili.collect(cache, client, NOW, max_pages=1, max_details=0)
+        diagnostic = result["status"]["errors"][0]["diagnostic"]
+        self.assertEqual(diagnostic["item_count"], 0)
+        self.assertEqual(diagnostic["api_code"], -101)
+        self.assertEqual(diagnostic["data_item_count"], 0)
+        self.assertFalse(diagnostic["has_more"])
+        self.assertNotIn("PRIVATE", json.dumps(result["status"]))
+        self.assertEqual(result["items"], before["items"])
+        self.assertEqual(cache, before)
+        self.assertEqual(result["status"]["last_success_at"], OLD)
+        self.assertEqual(result["status"]["outcome"], "degraded")
+        self.assertEqual(len(client.feed_calls), 1)
+
+    def test_feed_diagnostic_covers_shapes_without_copying_values(self):
+        for value, expected in ((None, "null"), ([], "array"), ("PRIVATE", "string"), (1, "number")):
+            self.assertEqual(bilibili.feed_diagnostic(value), {"response_type": expected})
+        result = bilibili.feed_diagnostic({"items": "PRIVATE", "code": "PRIVATE", "has_more": "PRIVATE"})
+        self.assertEqual(result["items_type"], "string")
+        self.assertNotIn("api_code", result)
+        self.assertNotIn("PRIVATE", json.dumps(result))
+
+
     async def test_incremental_two_pages_ignore_old_pin_and_keep_history(self):
         cache = new_cache("bilibili")
         for identity in (1, 2, 3):

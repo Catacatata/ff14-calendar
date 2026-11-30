@@ -79,12 +79,21 @@ async def run(args):
         if args.auth == "authenticated":
             try:
                 result = await try_collect("authenticated")
-                # 检查第一阶段 feed 是否被凭据限制返回了空数据或风控
                 status = result.get("status") or {}
-                first_feed_empty = any(err.get("stage") == "feed" for err in status.get("errors", []))
-                if first_feed_empty and not result.get("items"):
-                    print("B站凭据模式未能获取动态，尝试切换为匿名公开访客模式...")
-                    collected = await try_collect("anonymous")
+                # 只要凭据模式遇到 feed 错误（如返回空列表、风控、认证错误），立即回退到匿名公开访客模式重试
+                feed_failed = any(err.get("stage") == "feed" for err in status.get("errors", []))
+                if feed_failed:
+                    print("B站凭据模式获取动态受阻，尝试切换为匿名公开访客模式...")
+                    try:
+                        anon_result = await try_collect("anonymous")
+                        anon_status = anon_result.get("status") or {}
+                        # 若匿名模式成功或结果更好，采用匿名模式的结果
+                        if anon_status.get("outcome") == "ok" or not any(err.get("stage") == "feed" for err in anon_status.get("errors", [])):
+                            collected = anon_result
+                        else:
+                            collected = result
+                    except Exception:
+                        collected = result
                 else:
                     collected = result
             except Exception as auth_err:

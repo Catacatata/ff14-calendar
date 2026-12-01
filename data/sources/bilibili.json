@@ -4,20 +4,20 @@
   "status": {
     "outcome": "ok",
     "request_outcome": "ok",
-    "last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
-    "last_success_at": "2026-11-30T22:50:32.479497+00:00",
+    "last_attempt_at": "2026-12-01T17:37:46.713369+00:00",
+    "last_success_at": "2026-12-01T17:37:46.713369+00:00",
     "consecutive_failures": 0,
     "used_cache": false,
     "errors": [],
     "unresolved_error_count": 0,
     "content_complete": true,
     "coverage_complete": true,
-    "pages_fetched": 2,
+    "pages_fetched": 1,
     "feed_requests": 2,
-    "details_attempted": 15,
-    "seen_count": 25,
-    "new_count": 0,
-    "stop_reason": "known_overlap",
+    "details_attempted": 1,
+    "seen_count": 13,
+    "new_count": 1,
+    "stop_reason": "end_of_feed",
     "scan_incomplete": false,
     "scan_backlog": 0,
     "coverage_scope": "since_initial_recent_window",
@@ -42,7 +42,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -66,7 +66,7 @@
       },
       "feed_hash": "412c8a7d4561c622d27bf3b4c28ddfe42a0aaeb1db1dfe8d69fa847629823fa5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -111,7 +111,7 @@
       },
       "feed_hash": "1386a1318e1491dd25eca3ad108bdaa978a0e9d412ab5de471950fa1034a8002",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -157,7 +157,7 @@
       },
       "feed_hash": "5427a626a825930ad1e81c7d128ba07226d78ee8cc180398059bf519d94fbcf4",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -203,7 +203,7 @@
       },
       "feed_hash": "6b0691cf700315619f7ba105ab004159420c4397ce0a5b29c284f11ecf6c7e55",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -246,7 +246,7 @@
       },
       "feed_hash": "6eff657a4577bc444661f9f5a40a66ed4d0671b5b627227e39945147596f6dce",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -293,7 +293,7 @@
       },
       "feed_hash": "9ef756677830f17861027b8cd0c2d4c941b72573455f2083c70d0da76a1ca711",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -332,7 +332,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "unsupported"
     },
     "1271222882734702616": {
@@ -357,7 +357,7 @@
       },
       "feed_hash": "2e15fc46d461b69225e11ae9412a85592bf5aff16ac94fb0c145f01f799787df",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -398,7 +398,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "unsupported"
     },
     "1271215753052291081": {
@@ -422,7 +422,7 @@
       },
       "feed_hash": "9487139cb9ab4ebea9870a516cf7e97867719322c8ad0e7bbe6905a298819fc9",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -461,7 +461,7 @@
       },
       "feed_hash": "62be0b45530604eb95f7d92e7ab3c842035d3a41821680eab8a7b799f61398c5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-11-30T22:50:32.479497+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-11-30T22:50:32.479497+00:00",
       "content": {
@@ -1800,6 +1800,51 @@
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "6573bfb967b081395f6554eb3d62e119fa21af404f0dd307c39f7f7b3c3691fd"
+    },
+    "1276794086633766917": {
+      "id": "1276794086633766917",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_DRAW",
+      "published_at": "2026-12-01T08:53:09+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1276794086633766917",
+      "feed": {
+        "text": "#最终幻想14# #FF14# 《最终幻想14》7.59版本更新笔记公开\n7.59版本中将正式实装“大区自由匹配”功能。\n☆更新笔记:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396115☆",
+        "title": "",
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/b24bc6444ce34d1f6d28188ba0f3e4296655514.jpg"
+        ],
+        "links": [
+          "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396115",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ]
+      },
+      "feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd",
+      "first_seen_at": "2026-12-01T17:37:46.713369+00:00",
+      "last_seen_at": "2026-12-01T17:37:46.713369+00:00",
+      "content_state": "complete",
+      "detail_last_attempt_at": "2026-12-01T17:37:46.713369+00:00",
+      "content": {
+        "title": "",
+        "text": "#最终幻想14# #FF14# 《最终幻想14》7.59版本更新笔记公开\n7.59版本中将正式实装“大区自由匹配”功能。\n☆更新笔记:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396115☆",
+        "links": [
+          "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396115",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ],
+        "official_news_ids": [
+          "396115"
+        ],
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/b24bc6444ce34d1f6d28188ba0f3e4296655514.jpg"
+        ]
+      },
+      "content_hash": "980a4a9bcaa4fa73045a28d948fa31bc42fdd3b3f700f5546fc533992ec1c4cc",
+      "last_success_at": "2026-12-01T17:37:46.713369+00:00",
+      "detail_error": null,
+      "revision_count": 0,
+      "detail_feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd"
     }
   },
   "scan_queue": []

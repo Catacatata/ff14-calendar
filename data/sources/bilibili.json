@@ -2,41 +2,24 @@
   "schema_version": 1,
   "source": "bilibili",
   "status": {
-    "outcome": "degraded",
-    "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
-    "last_success_at": "2026-12-01T17:37:46.713369+00:00",
-    "consecutive_failures": 4,
-    "used_cache": true,
-    "errors": [
-      {
-        "stage": "feed",
-        "error_type": "SourceError",
-        "reason": "动态列表为空或结构异常，保留已有记录",
-        "diagnostic": {
-          "response_type": "object",
-          "present_fields": [
-            "items",
-            "has_more",
-            "offset"
-          ],
-          "items_type": "array",
-          "item_count": 0,
-          "has_more": false
-        }
-      }
-    ],
+    "outcome": "ok",
+    "request_outcome": "ok",
+    "last_attempt_at": "2026-12-04T18:16:41.123859+00:00",
+    "last_success_at": "2026-12-04T18:16:41.123859+00:00",
+    "consecutive_failures": 0,
+    "used_cache": false,
+    "errors": [],
     "unresolved_error_count": 0,
     "content_complete": true,
-    "coverage_complete": false,
-    "pages_fetched": 2,
+    "coverage_complete": true,
+    "pages_fetched": 3,
     "feed_requests": 3,
-    "details_attempted": 16,
+    "details_attempted": 2,
     "seen_count": 25,
-    "new_count": 0,
+    "new_count": 3,
     "stop_reason": "known_overlap",
-    "scan_incomplete": true,
-    "scan_backlog": 1,
+    "scan_incomplete": false,
+    "scan_backlog": 0,
     "coverage_scope": "since_initial_recent_window",
     "initial_history_limited": false,
     "pending_count": 0,
@@ -59,7 +42,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -83,7 +66,7 @@
       },
       "feed_hash": "412c8a7d4561c622d27bf3b4c28ddfe42a0aaeb1db1dfe8d69fa847629823fa5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -128,7 +111,7 @@
       },
       "feed_hash": "1386a1318e1491dd25eca3ad108bdaa978a0e9d412ab5de471950fa1034a8002",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -174,7 +157,7 @@
       },
       "feed_hash": "5427a626a825930ad1e81c7d128ba07226d78ee8cc180398059bf519d94fbcf4",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -220,7 +203,7 @@
       },
       "feed_hash": "6b0691cf700315619f7ba105ab004159420c4397ce0a5b29c284f11ecf6c7e55",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -263,7 +246,7 @@
       },
       "feed_hash": "6eff657a4577bc444661f9f5a40a66ed4d0671b5b627227e39945147596f6dce",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -310,7 +293,7 @@
       },
       "feed_hash": "9ef756677830f17861027b8cd0c2d4c941b72573455f2083c70d0da76a1ca711",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -349,7 +332,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1271222882734702616": {
@@ -374,7 +357,7 @@
       },
       "feed_hash": "2e15fc46d461b69225e11ae9412a85592bf5aff16ac94fb0c145f01f799787df",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -415,7 +398,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1271215753052291081": {
@@ -439,7 +422,7 @@
       },
       "feed_hash": "9487139cb9ab4ebea9870a516cf7e97867719322c8ad0e7bbe6905a298819fc9",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -478,7 +461,7 @@
       },
       "feed_hash": "62be0b45530604eb95f7d92e7ab3c842035d3a41821680eab8a7b799f61398c5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -516,7 +499,7 @@
       },
       "feed_hash": "b1a43bca646a83e0b1ec3d0c621e1faf14a73360b62fbdb7a284f682aba49636",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -560,7 +543,7 @@
       },
       "feed_hash": "9d3aa6233b9c7f07cf9822a3c73df6f3c3d2e8149b29f36ab0d5b2e3a218580f",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -602,7 +585,7 @@
       },
       "feed_hash": "dce36d99369e34cbdc40ba0c24c55145e6da01038c432044a6b7299c03a24b98",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -642,7 +625,7 @@
       },
       "feed_hash": "65672e1b52664b13d6adfdae1f0de90dd6f15fd0856f72a7c69ff74444b16969",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -681,7 +664,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1267167544501862451": {
@@ -699,7 +682,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1267101260311429200": {
@@ -717,7 +700,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1266791846553583656": {
@@ -735,7 +718,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1266789321112813576": {
@@ -753,7 +736,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "unsupported"
     },
     "1266784034002829316": {
@@ -1839,7 +1822,7 @@
       },
       "feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd",
       "first_seen_at": "2026-12-01T17:37:46.713369+00:00",
-      "last_seen_at": "2026-12-04T02:10:33.971270+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-04T02:10:33.971270+00:00",
       "content": {
@@ -1862,63 +1845,123 @@
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd"
+    },
+    "1277988409665650708": {
+      "id": "1277988409665650708",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_DRAW",
+      "published_at": "2026-12-04T14:07:44+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1277988409665650708",
+      "feed": {
+        "text": "#最终幻想14# #FF14# 角色创建系统即将全面升级!第94期制作人来信披露汇总!",
+        "title": "",
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/33d64818f6fe6de0647ec76741164b026655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/c004fd23b3abfd743155939e466173b26655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/5859a28cf52ddde92e26b6a3d9af5f1e6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/459b7f1492bafdda9b701d1efebce76d6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/7cc2d74aac32353fc0c09169ed6c2c556655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/14abcb72169df570fd7ad5880c852cac6655514.jpg"
+        ],
+        "links": [
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ]
+      },
+      "feed_hash": "2ddc67bf0699ff09b4930197a4006149be0fe622c5fc283b4b58eb5073251854",
+      "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
+      "content_state": "complete",
+      "detail_last_attempt_at": "2026-12-04T18:16:41.123859+00:00",
+      "content": {
+        "title": "",
+        "text": "#最终幻想14# #FF14# 角色创建系统即将全面升级!第94期制作人来信披露汇总!",
+        "links": [
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ],
+        "official_news_ids": [],
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/33d64818f6fe6de0647ec76741164b026655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/c004fd23b3abfd743155939e466173b26655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/5859a28cf52ddde92e26b6a3d9af5f1e6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/459b7f1492bafdda9b701d1efebce76d6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/7cc2d74aac32353fc0c09169ed6c2c556655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/14abcb72169df570fd7ad5880c852cac6655514.jpg"
+        ]
+      },
+      "content_hash": "76492fba624974d530f014d59d3666ec269ab1c4912bfe5aedd9cb1c2c2c7dce",
+      "last_success_at": "2026-12-04T18:16:41.123859+00:00",
+      "detail_error": null,
+      "revision_count": 0,
+      "detail_feed_hash": "2ddc67bf0699ff09b4930197a4006149be0fe622c5fc283b4b58eb5073251854"
+    },
+    "1277943832228397057": {
+      "id": "1277943832228397057",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_AV",
+      "published_at": "2026-12-04T11:14:45+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1277943832228397057",
+      "feed": {
+        "text": "",
+        "title": "",
+        "images": [],
+        "links": []
+      },
+      "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
+      "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
+      "content_state": "unsupported"
+    },
+    "1277905787370340356": {
+      "id": "1277905787370340356",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_DRAW",
+      "published_at": "2026-12-04T08:47:07+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1277905787370340356",
+      "feed": {
+        "text": "#最终幻想14# #FF14# 最终幻想14道具商城人气联动道具现已上架\n最终幻想14道具商城现已上架人气联动道具。本次商品为限时销售,将会在2027年4月4日下架,上次未能购买的冒险者不要错过这次机会!\n☆道具贩售时间:即日起~2027年4月4日15:00☆ \n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396284☆\n☆道具商城:https://qu.sdo.com/game/1☆ \n※今后也可能重新上架 最终幻想14道具商城人气联动道具现已上架",
+        "title": "",
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/c1c21ae74d1bb5bd68dc049bdb62dc3f6655514.jpg"
+        ],
+        "links": [
+          "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396284",
+          "https://qu.sdo.com/game/1",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ]
+      },
+      "feed_hash": "626cc9e619b06d8aa9f8d99cf07646efb41f3af3ba221eab04bb4e895e2d10dd",
+      "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
+      "last_seen_at": "2026-12-04T18:16:41.123859+00:00",
+      "content_state": "complete",
+      "detail_last_attempt_at": "2026-12-04T18:16:41.123859+00:00",
+      "content": {
+        "title": "",
+        "text": "#最终幻想14# #FF14# 最终幻想14道具商城人气联动道具现已上架\n最终幻想14道具商城现已上架人气联动道具。本次商品为限时销售,将会在2027年4月4日下架,上次未能购买的冒险者不要错过这次机会!\n☆道具贩售时间:即日起~2027年4月4日15:00☆ \n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396284☆\n☆道具商城:https://qu.sdo.com/game/1☆ \n※今后也可能重新上架 最终幻想14道具商城人气联动道具现已上架",
+        "links": [
+          "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396284",
+          "https://qu.sdo.com/game/1",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ],
+        "official_news_ids": [
+          "396284"
+        ],
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/c1c21ae74d1bb5bd68dc049bdb62dc3f6655514.jpg"
+        ]
+      },
+      "content_hash": "6730b7671170feaa7e2dde991dfdeb2e44cd1826fbb080d910a933c31a5731dc",
+      "last_success_at": "2026-12-04T18:16:41.123859+00:00",
+      "detail_error": null,
+      "revision_count": 0,
+      "detail_feed_hash": "626cc9e619b06d8aa9f8d99cf07646efb41f3af3ba221eab04bb4e895e2d10dd"
     }
   },
-  "scan_queue": [
-    {
-      "offset": "",
-      "boundary_ids": [
-        "1264885456619700246",
-        "1265190734297825303",
-        "1265193624826544152",
-        "1265194187412733971",
-        "1265195909710348304",
-        "1265201879692869640",
-        "1265207647833948161",
-        "1265208270604206102",
-        "1265210323613253651",
-        "1265210448204005393",
-        "1265210929248731136",
-        "1265211646448500770",
-        "1265212831865765893",
-        "1265213330115526661",
-        "1265214923560976387",
-        "1265216199165214757",
-        "1265216478324457489",
-        "1265218582839558149",
-        "1265218952229814277",
-        "1265219274359701540",
-        "1265219587858759696",
-        "1265221804078661636",
-        "1265223754006396951",
-        "1265252710678003712",
-        "1265345456181870597",
-        "1265358298128842769",
-        "1266023013023744000",
-        "1266784034002829316",
-        "1266789321112813576",
-        "1266791846553583656",
-        "1267101260311429200",
-        "1267167544501862451",
-        "1267534334754029605",
-        "1267543319816175635",
-        "1268121688695898119",
-        "1268911490237202441",
-        "1269362298601865237",
-        "1269447085541818368",
-        "1271215753052291081",
-        "1271221491128598553",
-        "1271222882734702616",
-        "1271245147819999440",
-        "1271572570361036824",
-        "1271609580116246536",
-        "1273409701834391558",
-        "1273813439445204998",
-        "1274198612158447624",
-        "1275361581928022049",
-        "1276794086633766917"
-      ],
-      "started_at": "2026-12-02T07:11:05.754240+00:00"
-    }
-  ]
+  "scan_queue": []
 }

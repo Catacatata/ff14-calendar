@@ -371,6 +371,18 @@
   ],
   "2026-12": [
     {
+      "id": 112,
+      "name": "星芒节",
+      "url": "https://actff1.web.sdo.com/project/20261208Starlight_Celebration/dwzvq176l1ta/index.html",
+      "begin_time": 1797494400,
+      "end_time": 1798729199,
+      "weight": 0,
+      "color": "#91b5a9",
+      "type": 2,
+      "daoyu_sw": 0,
+      "banner_url": null
+    },
+    {
       "id": 111,
       "name": "FF16联动",
       "url": "https://actff1.web.sdo.com/project/20261029ffxvi/uvjx9y9g2k2p/index.html",

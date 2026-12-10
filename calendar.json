@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T09:00:48.700630+08:00",
-  "generated_at_text": "2026-12-10 09:00:48",
+  "generated_at": "2026-12-10T19:52:05.068702+08:00",
+  "generated_at_text": "2026-12-10 19:52:05",
   "timezone": "Asia/Shanghai",
-  "event_count": 44,
+  "event_count": 45,
   "events": [
     {
       "id": "api-52",
@@ -445,6 +445,17 @@
       "time_kind": "start_only",
       "image": "images/events/d32bb94fe9d283dc71ec.webp",
       "description": "第94期制作人来信将于2026年12月4日举办。"
+    },
+    {
+      "id": "api-112",
+      "name": "星芒节",
+      "category": "季节活动",
+      "start": "2026-12-17T16:00:00+08:00",
+      "end": "2026-12-31T22:59:59+08:00",
+      "url": "https://actff1.web.sdo.com/project/20261208Starlight_Celebration/dwzvq176l1ta/index.html",
+      "image": "images/events/09cc258e9b2680734a7d.webp",
+      "description": "向星神献上祈祷的节日「星芒节」即将到来。",
+      "details_source": "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396533"
     }
   ]
 }

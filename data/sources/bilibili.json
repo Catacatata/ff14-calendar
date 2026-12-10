@@ -4,27 +4,11 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-09T13:01:52.938305+00:00",
+    "last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
     "last_success_at": "2026-12-06T18:07:38.155872+00:00",
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "used_cache": true,
     "errors": [
-      {
-        "stage": "feed",
-        "error_type": "SourceError",
-        "reason": "动态列表为空或结构异常，保留已有记录",
-        "diagnostic": {
-          "response_type": "object",
-          "present_fields": [
-            "items",
-            "has_more",
-            "offset"
-          ],
-          "items_type": "array",
-          "item_count": 0,
-          "has_more": false
-        }
-      },
       {
         "stage": "feed",
         "error_type": "SourceError",
@@ -45,12 +29,12 @@
     "unresolved_error_count": 0,
     "content_complete": true,
     "coverage_complete": false,
-    "pages_fetched": 0,
-    "feed_requests": 2,
-    "details_attempted": 0,
-    "seen_count": 0,
-    "new_count": 0,
-    "stop_reason": "feed_error",
+    "pages_fetched": 2,
+    "feed_requests": 3,
+    "details_attempted": 19,
+    "seen_count": 25,
+    "new_count": 1,
+    "stop_reason": "known_overlap",
     "scan_incomplete": true,
     "scan_backlog": 3,
     "coverage_scope": "since_initial_recent_window",
@@ -75,7 +59,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -99,9 +83,9 @@
       },
       "feed_hash": "412c8a7d4561c622d27bf3b4c28ddfe42a0aaeb1db1dfe8d69fa847629823fa5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《最终幻想14》12月1日全区全服更新维护公告\n我们将于12月1日13:00-12月3日13:00对全区全服进行更新维护。请各位冒险者互相转告,合理安排游戏时间,提前在安全区域下线。开服时间将视维护进展情况提前或延后,详细开服时间请关注官网公告。\n维护开始前,为了维持服务器数据稳定,即日起,超域传送、跨界传送的角色离线后将会以比平时更短的时间自动返回原始服,11/30 23:00将关闭超域传送转出和角色转服功能。大国防联军后勤补给站、道具商城等一切相关活动页面于2026年12月1日12:00暂停服务,维护结束后将陆续开放。\n※受本次维护影响,已经上传到服务器上的角色设置数据备份和客户端通用设置数据备份将会被清除,用户本地的数据不受影响,建议提前在本地做好保存,待维护结束后重新上传。\n※受本次维护影响的月卡账户(12/1-12/3期间持有月卡的账户)将会统一补发2天月卡,到账时间预计在维护结束后3个工作日内。\n\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396041 ☆\n☆预计维护时间:2026年12月1日13:00-12月3日13:00☆\n☆维护范围:全区全服☆\n☆本次维护内容☆\n-更新客户端版本至2026.11.25.0000.0000(7.59版本)\n-开放大区自由匹配功能",
@@ -118,7 +102,7 @@
         ]
       },
       "content_hash": "4215beafa5c062eb01e80abc10d7730978d613fd069a62bcd0a48800dbd62056",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "412c8a7d4561c622d27bf3b4c28ddfe42a0aaeb1db1dfe8d69fa847629823fa5"
@@ -144,9 +128,9 @@
       },
       "feed_hash": "1386a1318e1491dd25eca3ad108bdaa978a0e9d412ab5de471950fa1034a8002",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 莫古莫古★大收集 ~天文的行路 第2阶段~ 限时开启!\n「莫古莫古★大收集」是不定期举办的特殊活动。本次的「莫古莫古★大收集」奖励比以往更加丰厚,不仅有“渡渡鸟角笛”“钻石玲龙魔笛”,还有特别奖励“呜噜怪角笛”等你来兑换!\n※本活动可能受游戏维护等情况影响,实际开启时间可能延迟,敬请谅解。\n☆活动时间:2026年12月1日16:00~2027年1月12日15:59☆\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/395921☆",
@@ -163,7 +147,7 @@
         ]
       },
       "content_hash": "522019b0169833db256a5f427cdcfcf119f63e0349049ad857e76bb35b9b8ab0",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "1386a1318e1491dd25eca3ad108bdaa978a0e9d412ab5de471950fa1034a8002"
@@ -190,9 +174,9 @@
       },
       "feed_hash": "5427a626a825930ad1e81c7d128ba07226d78ee8cc180398059bf519d94fbcf4",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 第94期制作人来信转播 12月4日上演!\n第94期制作人来信将于2026年12月4日举办。届时FFXIV的制作人兼导演吉田直树将围绕《银海之天舟》中计划更新的角色创建系统,结合实机演示为大家带来最新情报,我们也将为大家带来同步转播。查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/395868\n☆直播时间:2026年12月4日 19:00~☆\n☆直播地址:网页链接☆",
@@ -210,7 +194,7 @@
         ]
       },
       "content_hash": "3c688427628594ed242fdfaa52315d285c6249a7707f92a9f956935e4d711d52",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "5427a626a825930ad1e81c7d128ba07226d78ee8cc180398059bf519d94fbcf4"
@@ -236,9 +220,9 @@
       },
       "feed_hash": "6b0691cf700315619f7ba105ab004159420c4397ce0a5b29c284f11ecf6c7e55",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14##FF14#《艾欧泽亚风尚·FF14纪念刊》小雪特辑!\n天转寒,地初冻,雪轻扬。花雪随风不厌看,更多还肯失林峦——愿这花雪随风的每一眼凝望,都望见冬日里最清澈的远方,和最笃定的归途。",
@@ -253,7 +237,7 @@
         ]
       },
       "content_hash": "e37e493bc2826ca1ce3069fc035de48b38c511c3cebc9bed713fdc3e44312918",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "6b0691cf700315619f7ba105ab004159420c4397ce0a5b29c284f11ecf6c7e55"
@@ -279,9 +263,9 @@
       },
       "feed_hash": "6eff657a4577bc444661f9f5a40a66ed4d0671b5b627227e39945147596f6dce",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# FANFESTIVAL2026第三站 Q&A节目文字版公开!\nFANFESTIVAL2026第三站中,由《最终幻想XIV》制作人兼导演吉田直树回答各类提问的两档节目【吉田P的快问快答】及【LIVE Q&A】文字版正式公开!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/395673☆",
@@ -298,7 +282,7 @@
         ]
       },
       "content_hash": "33164d27e0976172da9696d748821cf1816f0e3600ea8286f31f9f7d91d1b995",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "6eff657a4577bc444661f9f5a40a66ed4d0671b5b627227e39945147596f6dce"
@@ -326,9 +310,9 @@
       },
       "feed_hash": "9ef756677830f17861027b8cd0c2d4c941b72573455f2083c70d0da76a1ca711",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-06T18:07:38.155872+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-06T18:07:38.155872+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 新品报到🎉另类褶边连衣裙现已上架道具商城啦~\n搭配示例这就端上,轻松抄作业不踩雷。冒险者们快来发挥创意,评论区晒出你的搭配,互相种草吧!",
@@ -345,7 +329,7 @@
         ]
       },
       "content_hash": "b5edada5581a7ee8f364ca3aca85b43347a603b1eb94c1826f317786174d2c2e",
-      "last_success_at": "2026-12-06T18:07:38.155872+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "9ef756677830f17861027b8cd0c2d4c941b72573455f2083c70d0da76a1ca711"
@@ -365,7 +349,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-06T18:07:38.155872+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "unsupported"
     },
     "1271222882734702616": {
@@ -390,9 +374,9 @@
       },
       "feed_hash": "2e15fc46d461b69225e11ae9412a85592bf5aff16ac94fb0c145f01f799787df",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-05T09:21:24.448774+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14#《银海之天舟》冒险准备活动开启!《金曦冒险录·银冬将至》现已限时上架道具商城!\n若您已完成主线任务「晓月之终途」,即可借助《金曦冒险录·银冬将至》更快接上《银海之天舟》的剧情。\n一口气追上最新的7.5版本,为即将到来的《银海之天舟》大冒险做好准备吧!\n☆上架时间:2026年11月16日16:00 ~ 8.0版本更新维护开始前\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/395589☆\n配合本次活动的举办,制作人兼导演吉田直树先生也公开了《制作人来信》,欢迎一并阅读!\n☆网页链接:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/395598☆",
@@ -411,7 +395,7 @@
         ]
       },
       "content_hash": "061908c7eff6f8d2cfba7e2709cb34a7865b52947f65e088edc42335e888710c",
-      "last_success_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "2e15fc46d461b69225e11ae9412a85592bf5aff16ac94fb0c145f01f799787df"
@@ -431,7 +415,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "unsupported"
     },
     "1271215753052291081": {
@@ -455,9 +439,9 @@
       },
       "feed_hash": "9487139cb9ab4ebea9870a516cf7e97867719322c8ad0e7bbe6905a298819fc9",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-05T09:21:24.448774+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14#道具商城新道具现已上架:另类褶边连衣裙套装\n石之家「时装灵感季」火热进行中!前往「时装灵感季」专题页面,浏览优秀搭配,更可领取心仪搭配师专属优惠券,购买新品时装也可使用!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/395582☆",
@@ -474,7 +458,7 @@
         ]
       },
       "content_hash": "774a342529fe5814e167f003bc4983e267e8dd18edf0891996fd7f9b5b4c73e8",
-      "last_success_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "9487139cb9ab4ebea9870a516cf7e97867719322c8ad0e7bbe6905a298819fc9"
@@ -494,9 +478,9 @@
       },
       "feed_hash": "62be0b45530604eb95f7d92e7ab3c842035d3a41821680eab8a7b799f61398c5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-05T09:21:24.448774+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "非常感谢各位一直以来对FINAL FANTASY XIV官方乐团THE PRIMALS的支持。\n\n我们在此沉痛地向各位通知,贝斯手岩井英吉先生不幸逝世。\n在之前中国粉丝节的舞台上,他为我们带来令人震撼的演出,\n\n如今却突然传来噩耗,让我们深感震惊。\n\n《最终幻想14》中国运营团队的全体成员表示深深的哀悼。\n\n我们将珍惜并铭记岩井先生所留下的一切。\n\n此刻,唯有愿他安息。\n\n《最终幻想14》中国运营团队全体成员",
@@ -505,7 +489,7 @@
         "images": []
       },
       "content_hash": "9163a98392e976cef2a1835723bd089d9f12607a25a51aa6e566865b2c277e8c",
-      "last_success_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "62be0b45530604eb95f7d92e7ab3c842035d3a41821680eab8a7b799f61398c5"
@@ -532,9 +516,9 @@
       },
       "feed_hash": "b1a43bca646a83e0b1ec3d0c621e1faf14a73360b62fbdb7a284f682aba49636",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-05T09:21:24.448774+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《FF14》x《FF16》联动复刻限时开启!\n在联动活动开启期间游玩联动任务,获取防具、坐骑以及宠物等丰厚奖励!快前往活动专题站一探究竟吧!\n☆活动时间:2026年11月18日16:00~2026年12月9日22:59☆\n☆活动专题:https://actff1.web.sdo.com/project/20261029ffxvi/uvjx9y9g2k2p/index.html☆",
@@ -550,7 +534,7 @@
         ]
       },
       "content_hash": "9b493424c302b1d2bfe72265ee2a600363918670e6f9d949ee96c6d857cf4788",
-      "last_success_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "b1a43bca646a83e0b1ec3d0c621e1faf14a73360b62fbdb7a284f682aba49636"
@@ -576,9 +560,9 @@
       },
       "feed_hash": "9d3aa6233b9c7f07cf9822a3c73df6f3c3d2e8149b29f36ab0d5b2e3a218580f",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-05T09:21:24.448774+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《最终幻想14》7.58版本更新笔记公开\n7.58版本中将对“斗兽奇弈”进行调整,并提高“阿卡狄亚零式登天斗技场重量级”中“超越之力”的效果。\n☆更新笔记:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/395351☆",
@@ -595,7 +579,7 @@
         ]
       },
       "content_hash": "6e5fa6a25788180fec3eb3492c9c55150a0a737418eb5465aaef3dfe676d421f",
-      "last_success_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "9d3aa6233b9c7f07cf9822a3c73df6f3c3d2e8149b29f36ab0d5b2e3a218580f"
@@ -618,9 +602,9 @@
       },
       "feed_hash": "dce36d99369e34cbdc40ba0c24c55145e6da01038c432044a6b7299c03a24b98",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-05T09:21:24.448774+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "《艾欧泽亚风尚·FF14纪念刊》\n霜风起,草木归根。天水清相入,秋冬气始交——愿这清寒初冬的每一缕晨光,都照亮你旅途中未曾冷却的初心。",
@@ -632,7 +616,7 @@
         ]
       },
       "content_hash": "3d7953cc9be4cd77f07b509715168df14bc16a64de24d38a7e4b42c1a8c656b0",
-      "last_success_at": "2026-12-05T09:21:24.448774+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "dce36d99369e34cbdc40ba0c24c55145e6da01038c432044a6b7299c03a24b98"
@@ -1855,9 +1839,9 @@
       },
       "feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd",
       "first_seen_at": "2026-12-01T17:37:46.713369+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《最终幻想14》7.59版本更新笔记公开\n7.59版本中将正式实装“大区自由匹配”功能。\n☆更新笔记:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396115☆",
@@ -1874,7 +1858,7 @@
         ]
       },
       "content_hash": "980a4a9bcaa4fa73045a28d948fa31bc42fdd3b3f700f5546fc533992ec1c4cc",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd"
@@ -1904,9 +1888,9 @@
       },
       "feed_hash": "2ddc67bf0699ff09b4930197a4006149be0fe622c5fc283b4b58eb5073251854",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 角色创建系统即将全面升级!第94期制作人来信披露汇总!",
@@ -1925,7 +1909,7 @@
         ]
       },
       "content_hash": "76492fba624974d530f014d59d3666ec269ab1c4912bfe5aedd9cb1c2c2c7dce",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "2ddc67bf0699ff09b4930197a4006149be0fe622c5fc283b4b58eb5073251854"
@@ -1945,7 +1929,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "unsupported"
     },
     "1277905787370340356": {
@@ -1970,9 +1954,9 @@
       },
       "feed_hash": "626cc9e619b06d8aa9f8d99cf07646efb41f3af3ba221eab04bb4e895e2d10dd",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 最终幻想14道具商城人气联动道具现已上架\n最终幻想14道具商城现已上架人气联动道具。本次商品为限时销售,将会在2027年4月4日下架,上次未能购买的冒险者不要错过这次机会!\n☆道具贩售时间:即日起~2027年4月4日15:00☆ \n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396284☆\n☆道具商城:https://qu.sdo.com/game/1☆ \n※今后也可能重新上架 最终幻想14道具商城人气联动道具现已上架",
@@ -1990,7 +1974,7 @@
         ]
       },
       "content_hash": "6730b7671170feaa7e2dde991dfdeb2e44cd1826fbb080d910a933c31a5731dc",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "626cc9e619b06d8aa9f8d99cf07646efb41f3af3ba221eab04bb4e895e2d10dd"
@@ -2010,7 +1994,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-05T09:21:24.448774+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "unsupported"
     },
     "1279010586156335106": {
@@ -2034,9 +2018,9 @@
       },
       "feed_hash": "1f25f654ee759ab6a6dd8ca125b7c4fcb627c20a30e7d9ad27d694f0544598f5",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《最终幻想14:银海之天舟》性能测试工具现已发布!\n您可以一边欣赏全新冒险舞台“第四世界”的风景、人们的日常生活,以及与维斯纳等伙伴并肩作战的场景,一边测试Windows PC的性能并获取性能评分。\n此外,您还可以通过本工具抢先体验将在8.0版本中更新的角色创建功能!\n通过性能测试工具,抢先感受《银海之天舟》的世界吧!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396294☆",
@@ -2053,7 +2037,7 @@
         ]
       },
       "content_hash": "795dd29815d116a062f01ffef345bf14c4820f8d1b14e009bfcee484efc5cd32",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "1f25f654ee759ab6a6dd8ca125b7c4fcb627c20a30e7d9ad27d694f0544598f5"
@@ -2079,9 +2063,9 @@
       },
       "feed_hash": "c718a6694b8041441314a4f3416943430edbb2c25508dd0ea3426c80f4e8bc51",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-07T23:10:35.692399+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14##FF14#《艾欧泽亚风尚·FF14纪念刊》大雪特辑!\n寒云散,雪初霁,天澄明。晨起开门雪满山,雪晴云淡日光寒——日光寒而山色明,行过风雪的人方知,最辽阔的风景总在雪停之后。",
@@ -2096,7 +2080,7 @@
         ]
       },
       "content_hash": "067f3adc91138cd63f9ea8abd1754ae8bb0754967f42dec1c922613a717601ff",
-      "last_success_at": "2026-12-07T23:10:35.692399+00:00",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "c718a6694b8041441314a4f3416943430edbb2c25508dd0ea3426c80f4e8bc51"
@@ -2116,7 +2100,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "unsupported"
     },
     "1279370641822187557": {
@@ -2140,7 +2124,7 @@
           "http://i0.hdslb.com/bfs/new_dyn/d6aa51aa6628afa5e8407528bd233bdf6655514.jpg",
           "http://i0.hdslb.com/bfs/new_dyn/9662d07ca07ef112460e579385c2c54f6655514.jpg",
           "http://i0.hdslb.com/bfs/new_dyn/a9e69105f3eefe1d99f51b06d2d07a166655514.jpg",
-          "http://i0.hdslb.com/bfs/new_dyn/d12d61450c4b1c6100cab35714b54e2c6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/db36a6e8377ae8686700d144cf82d3f86655514.jpg",
           "http://i0.hdslb.com/bfs/new_dyn/a919d96c51d849d8691db7754c0ddb296655514.jpg"
         ],
         "links": [
@@ -2150,11 +2134,11 @@
           "https://search.bilibili.com/all?keyword=FF14"
         ]
       },
-      "feed_hash": "e2583cb0d45efcb950322f9da7d2805189c881298894c19f5eeee8561da9ab15",
+      "feed_hash": "3b084ffd289de2002e517cace2b045736795d40aee72e777e6eda169e954cfbc",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-08T21:31:19.126028+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-08T21:31:19.126028+00:00",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 12/26-12/27 最终幻想14参展上海CP33\n最终幻想14将于12月26日-12月27日参展上海CP33,拍照集赞得热舞绿光眼镜;Coser到场领狂热糖潮亚克力卡套以及强敌挑战赛等趣味活动等待各位冒险者的参与。此次也将设有周边贩售区供大家选购精美周边!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396329☆ \n☆强敌挑战赛抽选报名:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396326☆",
@@ -2179,15 +2163,90 @@
           "http://i0.hdslb.com/bfs/new_dyn/d6aa51aa6628afa5e8407528bd233bdf6655514.jpg",
           "http://i0.hdslb.com/bfs/new_dyn/9662d07ca07ef112460e579385c2c54f6655514.jpg",
           "http://i0.hdslb.com/bfs/new_dyn/a9e69105f3eefe1d99f51b06d2d07a166655514.jpg",
-          "http://i0.hdslb.com/bfs/new_dyn/d12d61450c4b1c6100cab35714b54e2c6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/db36a6e8377ae8686700d144cf82d3f86655514.jpg",
           "http://i0.hdslb.com/bfs/new_dyn/a919d96c51d849d8691db7754c0ddb296655514.jpg"
         ]
       },
-      "content_hash": "9896f9780f3572c845a32e44e6314946378bf848772769024139538a686bbdbc",
-      "last_success_at": "2026-12-08T21:31:19.126028+00:00",
+      "content_hash": "3a55571f651263c2714ba58b227a6b3601bca1c3278b14198982da4bdbd569cb",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
+      "detail_error": null,
+      "revision_count": 1,
+      "detail_feed_hash": "3b084ffd289de2002e517cace2b045736795d40aee72e777e6eda169e954cfbc",
+      "previous_versions": [
+        {
+          "content_hash": "9896f9780f3572c845a32e44e6314946378bf848772769024139538a686bbdbc",
+          "replaced_at": "2026-12-10T00:18:21.737109+00:00",
+          "content": {
+            "title": "",
+            "text": "#最终幻想14# #FF14# 12/26-12/27 最终幻想14参展上海CP33\n最终幻想14将于12月26日-12月27日参展上海CP33,拍照集赞得热舞绿光眼镜;Coser到场领狂热糖潮亚克力卡套以及强敌挑战赛等趣味活动等待各位冒险者的参与。此次也将设有周边贩售区供大家选购精美周边!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396329☆ \n☆强敌挑战赛抽选报名:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396326☆",
+            "links": [
+              "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396329",
+              "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396326",
+              "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+              "https://search.bilibili.com/all?keyword=FF14"
+            ],
+            "official_news_ids": [
+              "396326",
+              "396329"
+            ],
+            "images": [
+              "http://i0.hdslb.com/bfs/new_dyn/675f21b506ca5a0c793456f3225a4eb66655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/ad13598d84b48640c475ca93f9a3f6e86655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/0f16cf9bc9590f98f7456b1dce84ec426655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/d06ebc01b8e19885ccc717ddf1207ae06655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/5cc34ca682eb08e8accd2aae70127b006655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/1fc8652fed06257634c800b4af154d086655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/062121b6bbfc0da7522d6260f9f47d3b6655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/d6aa51aa6628afa5e8407528bd233bdf6655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/9662d07ca07ef112460e579385c2c54f6655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/a9e69105f3eefe1d99f51b06d2d07a166655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/d12d61450c4b1c6100cab35714b54e2c6655514.jpg",
+              "http://i0.hdslb.com/bfs/new_dyn/a919d96c51d849d8691db7754c0ddb296655514.jpg"
+            ]
+          }
+        }
+      ]
+    },
+    "1279765886208573477": {
+      "id": "1279765886208573477",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_DRAW",
+      "published_at": "2026-12-09T09:05:15+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1279765886208573477",
+      "feed": {
+        "text": "#最终幻想14# #FF14# 最终幻想14 ×支付宝全端动态皮肤现已上线!\n9位熟悉的伙伴化身主题皮肤,将冒险记忆延伸至每一次日常互动。即刻打开支付宝app,搜索“最终幻想14”,让每一次打开支付宝,都能遇见熟悉的伙伴。",
+        "title": "",
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/ded25bb1c48396b8d6d473a2e8048b8d6655514.jpg"
+        ],
+        "links": [
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ]
+      },
+      "feed_hash": "bbddb870a7b1440b9b694f9f1a688a98b70807355044e79abeefa8888dce4ca8",
+      "first_seen_at": "2026-12-10T00:18:21.737109+00:00",
+      "last_seen_at": "2026-12-10T00:18:21.737109+00:00",
+      "content_state": "complete",
+      "detail_last_attempt_at": "2026-12-10T00:18:21.737109+00:00",
+      "content": {
+        "title": "",
+        "text": "#最终幻想14# #FF14# 最终幻想14 ×支付宝全端动态皮肤现已上线!\n9位熟悉的伙伴化身主题皮肤,将冒险记忆延伸至每一次日常互动。即刻打开支付宝app,搜索“最终幻想14”,让每一次打开支付宝,都能遇见熟悉的伙伴。",
+        "links": [
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ],
+        "official_news_ids": [],
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/ded25bb1c48396b8d6d473a2e8048b8d6655514.jpg"
+        ]
+      },
+      "content_hash": "6456e846cf576d49ac2b833b4bcf6d213374ac3a42a5f2c1ee31d3cdcffed0b6",
+      "last_success_at": "2026-12-10T00:18:21.737109+00:00",
       "detail_error": null,
       "revision_count": 0,
-      "detail_feed_hash": "e2583cb0d45efcb950322f9da7d2805189c881298894c19f5eeee8561da9ab15"
+      "detail_feed_hash": "bbddb870a7b1440b9b694f9f1a688a98b70807355044e79abeefa8888dce4ca8"
     }
   },
   "scan_queue": [

@@ -4,11 +4,27 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
+    "last_attempt_at": "2026-12-11T16:41:02.107620+00:00",
     "last_success_at": "2026-12-06T18:07:38.155872+00:00",
-    "consecutive_failures": 8,
+    "consecutive_failures": 9,
     "used_cache": true,
     "errors": [
+      {
+        "stage": "feed",
+        "error_type": "SourceError",
+        "reason": "动态列表为空或结构异常，保留已有记录",
+        "diagnostic": {
+          "response_type": "object",
+          "present_fields": [
+            "items",
+            "has_more",
+            "offset"
+          ],
+          "items_type": "array",
+          "item_count": 0,
+          "has_more": false
+        }
+      },
       {
         "stage": "feed",
         "error_type": "SourceError",
@@ -29,12 +45,12 @@
     "unresolved_error_count": 0,
     "content_complete": true,
     "coverage_complete": false,
-    "pages_fetched": 2,
-    "feed_requests": 3,
-    "details_attempted": 17,
-    "seen_count": 25,
+    "pages_fetched": 0,
+    "feed_requests": 2,
+    "details_attempted": 0,
+    "seen_count": 0,
     "new_count": 0,
-    "stop_reason": "known_overlap",
+    "stop_reason": "feed_error",
     "scan_incomplete": true,
     "scan_backlog": 2,
     "coverage_scope": "since_initial_recent_window",

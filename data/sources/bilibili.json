@@ -4,27 +4,11 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-11T16:41:02.107620+00:00",
+    "last_attempt_at": "2026-12-12T02:45:27.191212+00:00",
     "last_success_at": "2026-12-06T18:07:38.155872+00:00",
-    "consecutive_failures": 9,
+    "consecutive_failures": 10,
     "used_cache": true,
     "errors": [
-      {
-        "stage": "feed",
-        "error_type": "SourceError",
-        "reason": "动态列表为空或结构异常，保留已有记录",
-        "diagnostic": {
-          "response_type": "object",
-          "present_fields": [
-            "items",
-            "has_more",
-            "offset"
-          ],
-          "items_type": "array",
-          "item_count": 0,
-          "has_more": false
-        }
-      },
       {
         "stage": "feed",
         "error_type": "SourceError",
@@ -45,12 +29,12 @@
     "unresolved_error_count": 0,
     "content_complete": true,
     "coverage_complete": false,
-    "pages_fetched": 0,
-    "feed_requests": 2,
-    "details_attempted": 0,
-    "seen_count": 0,
-    "new_count": 0,
-    "stop_reason": "feed_error",
+    "pages_fetched": 2,
+    "feed_requests": 3,
+    "details_attempted": 3,
+    "seen_count": 25,
+    "new_count": 1,
+    "stop_reason": "known_overlap",
     "scan_incomplete": true,
     "scan_backlog": 2,
     "coverage_scope": "since_initial_recent_window",
@@ -75,7 +59,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -99,7 +83,7 @@
       },
       "feed_hash": "412c8a7d4561c622d27bf3b4c28ddfe42a0aaeb1db1dfe8d69fa847629823fa5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -144,7 +128,7 @@
       },
       "feed_hash": "1386a1318e1491dd25eca3ad108bdaa978a0e9d412ab5de471950fa1034a8002",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -190,7 +174,7 @@
       },
       "feed_hash": "5427a626a825930ad1e81c7d128ba07226d78ee8cc180398059bf519d94fbcf4",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -236,7 +220,7 @@
       },
       "feed_hash": "6b0691cf700315619f7ba105ab004159420c4397ce0a5b29c284f11ecf6c7e55",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -279,7 +263,7 @@
       },
       "feed_hash": "6eff657a4577bc444661f9f5a40a66ed4d0671b5b627227e39945147596f6dce",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -326,7 +310,7 @@
       },
       "feed_hash": "9ef756677830f17861027b8cd0c2d4c941b72573455f2083c70d0da76a1ca711",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -365,7 +349,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "unsupported"
     },
     "1271222882734702616": {
@@ -390,7 +374,7 @@
       },
       "feed_hash": "2e15fc46d461b69225e11ae9412a85592bf5aff16ac94fb0c145f01f799787df",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -431,7 +415,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "unsupported"
     },
     "1271215753052291081": {
@@ -455,7 +439,7 @@
       },
       "feed_hash": "9487139cb9ab4ebea9870a516cf7e97867719322c8ad0e7bbe6905a298819fc9",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -494,7 +478,7 @@
       },
       "feed_hash": "62be0b45530604eb95f7d92e7ab3c842035d3a41821680eab8a7b799f61398c5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -532,7 +516,7 @@
       },
       "feed_hash": "b1a43bca646a83e0b1ec3d0c621e1faf14a73360b62fbdb7a284f682aba49636",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -1855,7 +1839,7 @@
       },
       "feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd",
       "first_seen_at": "2026-12-01T17:37:46.713369+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -1904,7 +1888,7 @@
       },
       "feed_hash": "2ddc67bf0699ff09b4930197a4006149be0fe622c5fc283b4b58eb5073251854",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -1945,7 +1929,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "unsupported"
     },
     "1277905787370340356": {
@@ -1970,7 +1954,7 @@
       },
       "feed_hash": "626cc9e619b06d8aa9f8d99cf07646efb41f3af3ba221eab04bb4e895e2d10dd",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -2010,7 +1994,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-05T09:21:24.448774+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "unsupported"
     },
     "1279010586156335106": {
@@ -2034,7 +2018,7 @@
       },
       "feed_hash": "1f25f654ee759ab6a6dd8ca125b7c4fcb627c20a30e7d9ad27d694f0544598f5",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -2079,7 +2063,7 @@
       },
       "feed_hash": "c718a6694b8041441314a4f3416943430edbb2c25508dd0ea3426c80f4e8bc51",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -2116,7 +2100,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "unsupported"
     },
     "1279370641822187557": {
@@ -2152,7 +2136,7 @@
       },
       "feed_hash": "3b084ffd289de2002e517cace2b045736795d40aee72e777e6eda169e954cfbc",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-11T02:50:37.540396+00:00",
       "content": {
@@ -2243,9 +2227,9 @@
       },
       "feed_hash": "e53c3fedcaae604ddaad15aa8af59742d899d4239c7442bdc8e9f2b6f525b56f",
       "first_seen_at": "2026-12-10T00:18:21.737109+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-10T11:52:29.880616+00:00",
+      "detail_last_attempt_at": "2026-12-12T02:45:27.191212+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 最终幻想14 ×支付宝全端动态皮肤现已上线!\n9位熟悉的伙伴化身主题皮肤,将冒险记忆延伸至每一次日常互动。即刻打开支付宝app,搜索“最终幻想14”,让每一次打开支付宝,都能遇见熟悉的伙伴。",
@@ -2259,7 +2243,7 @@
         ]
       },
       "content_hash": "4d6cb77273776309a16d4975a7ecfafa27574cbc9fbe35e87136ac1bd345c129",
-      "last_success_at": "2026-12-10T11:52:29.880616+00:00",
+      "last_success_at": "2026-12-12T02:45:27.191212+00:00",
       "detail_error": null,
       "revision_count": 1,
       "detail_feed_hash": "e53c3fedcaae604ddaad15aa8af59742d899d4239c7442bdc8e9f2b6f525b56f",
@@ -2303,9 +2287,9 @@
       },
       "feed_hash": "d11ccffcb3e5f2048eca7907540c983dc67cc9fda087b1aa0d28ee62aaeaa2f8",
       "first_seen_at": "2026-12-10T11:52:29.880616+00:00",
-      "last_seen_at": "2026-12-11T02:50:37.540396+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-10T11:52:29.880616+00:00",
+      "detail_last_attempt_at": "2026-12-12T02:45:27.191212+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 【季节活动】星芒节与承载友情的雪橇\n向星神献上祈祷的节日「星芒节」即将到来。各个主城以及居民区将装饰得晶光闪闪,等待各位冒险者的到来!快去找米·凯特露天剧场的阿姆·加兰基了解详情吧!\n※季节活动开启后,可能部分地图或副本短期内体验人数较多,会发生前方区域繁忙或是副本需要预约的情况,请您稍后再次尝试。季节活动会持续开放一段时间,请冒险者们有序进行。\n☆活动时间:2026年12月17日16:00 ~ 2026年12月31日22:59☆\n☆活动专题:https://actff1.web.sdo.com/project/20261208Starlight_Celebration/dwzvq176l1ta/index.html☆",
@@ -2320,10 +2304,57 @@
         ]
       },
       "content_hash": "3425d9ab0bd0fc99f0d3a4807974a2b2bad46f3adc36b34c7186554d214d036a",
-      "last_success_at": "2026-12-10T11:52:29.880616+00:00",
+      "last_success_at": "2026-12-12T02:45:27.191212+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "d11ccffcb3e5f2048eca7907540c983dc67cc9fda087b1aa0d28ee62aaeaa2f8"
+    },
+    "1280475208644296737": {
+      "id": "1280475208644296737",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_DRAW",
+      "published_at": "2026-12-11T06:57:47+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1280475208644296737",
+      "feed": {
+        "text": "#最终幻想14# #FF14# 「幻想巡游!寻迹艾欧泽亚」近期活动一览!\n随着大区自由匹配功能的开启,「超域幻想」也将以全新的名称「幻想巡游」与各位冒险者见面!\n从别具一格的主题乐园,到精彩纷呈的音乐会、舞台剧,艾欧泽亚的大地上还有许多由冒险者们创造的精彩故事等待着大家发现!\n欢迎各位冒险者前去游玩,尽情探索属于你们的幻想世界吧!\n温馨提醒:活动举办期间可能会出现部分地图区域人员较多、无法正常进入等情况,请酌情前往~\n(以上活动均由玩家群体自行组织,官方仅作推荐。对于活动现场可能出现的各类情况,敬请各位冒险者理解并自行留意相关风险,感谢各位冒险者的支持。)\n※如果您正在筹备音乐会/花街巡游/主题乐园/大型舞台剧演出等大型玩家活动,那就快快报名申请加入计划吧!\n我们将定期挑选合适的活动,给予官方宣传支持,包括但不限于官方平台转发、官方活动宣传图制作等~各位正在筹备活动的冒险者快快行动起来吧!\n☆石之家:https://ff14risingstones.web.sdo.com/pc/index.html#/post/detail/121889\n※工作人员将每周查阅申请信息,请耐心等待回复!\n※感谢各位冒险者的大力支持!",
+        "title": "",
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/d09ca42086094f6540df5725d4a7443b6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/8a1f2bceebbb28d0cfd6870032b2ce976655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/5a74e606143d8a08fe193d52dcadf6256655514.jpg"
+        ],
+        "links": [
+          "https://ff14risingstones.web.sdo.com/pc/index.html#/post/detail/121889",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ]
+      },
+      "feed_hash": "f837b99dfbf9f2c2a968ea3cf30641dd4465551d4f5f34ee0c9df0edda7f69b6",
+      "first_seen_at": "2026-12-12T02:45:27.191212+00:00",
+      "last_seen_at": "2026-12-12T02:45:27.191212+00:00",
+      "content_state": "complete",
+      "detail_last_attempt_at": "2026-12-12T02:45:27.191212+00:00",
+      "content": {
+        "title": "",
+        "text": "#最终幻想14# #FF14# 「幻想巡游!寻迹艾欧泽亚」近期活动一览!\n随着大区自由匹配功能的开启,「超域幻想」也将以全新的名称「幻想巡游」与各位冒险者见面!\n从别具一格的主题乐园,到精彩纷呈的音乐会、舞台剧,艾欧泽亚的大地上还有许多由冒险者们创造的精彩故事等待着大家发现!\n欢迎各位冒险者前去游玩,尽情探索属于你们的幻想世界吧!\n温馨提醒:活动举办期间可能会出现部分地图区域人员较多、无法正常进入等情况,请酌情前往~\n(以上活动均由玩家群体自行组织,官方仅作推荐。对于活动现场可能出现的各类情况,敬请各位冒险者理解并自行留意相关风险,感谢各位冒险者的支持。)\n※如果您正在筹备音乐会/花街巡游/主题乐园/大型舞台剧演出等大型玩家活动,那就快快报名申请加入计划吧!\n我们将定期挑选合适的活动,给予官方宣传支持,包括但不限于官方平台转发、官方活动宣传图制作等~各位正在筹备活动的冒险者快快行动起来吧!\n☆石之家:https://ff14risingstones.web.sdo.com/pc/index.html#/post/detail/121889\n※工作人员将每周查阅申请信息,请耐心等待回复!\n※感谢各位冒险者的大力支持!",
+        "links": [
+          "https://ff14risingstones.web.sdo.com/pc/index.html#/post/detail/121889",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ],
+        "official_news_ids": [],
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/d09ca42086094f6540df5725d4a7443b6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/8a1f2bceebbb28d0cfd6870032b2ce976655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/5a74e606143d8a08fe193d52dcadf6256655514.jpg"
+        ]
+      },
+      "content_hash": "6f1d1ab7f50726808716a0d0efe2f4b305cd747ed29c5d0b5ec77745bf8a002e",
+      "last_success_at": "2026-12-12T02:45:27.191212+00:00",
+      "detail_error": null,
+      "revision_count": 0,
+      "detail_feed_hash": "f837b99dfbf9f2c2a968ea3cf30641dd4465551d4f5f34ee0c9df0edda7f69b6"
     }
   },
   "scan_queue": [

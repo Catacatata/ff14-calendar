@@ -4,11 +4,27 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-14T01:16:30.949502+00:00",
+    "last_attempt_at": "2026-12-14T15:56:36.056778+00:00",
     "last_success_at": "2026-12-13T14:38:32.745806+00:00",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "used_cache": true,
     "errors": [
+      {
+        "stage": "feed",
+        "error_type": "SourceError",
+        "reason": "动态列表为空或结构异常，保留已有记录",
+        "diagnostic": {
+          "response_type": "object",
+          "present_fields": [
+            "items",
+            "has_more",
+            "offset"
+          ],
+          "items_type": "array",
+          "item_count": 0,
+          "has_more": false
+        }
+      },
       {
         "stage": "feed",
         "error_type": "SourceError",
@@ -30,7 +46,7 @@
     "content_complete": true,
     "coverage_complete": false,
     "pages_fetched": 0,
-    "feed_requests": 1,
+    "feed_requests": 2,
     "details_attempted": 0,
     "seen_count": 0,
     "new_count": 0,

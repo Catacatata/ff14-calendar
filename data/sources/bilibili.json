@@ -4,17 +4,17 @@
   "status": {
     "outcome": "ok",
     "request_outcome": "ok",
-    "last_attempt_at": "2026-12-20T06:44:04.060556+00:00",
-    "last_success_at": "2026-12-20T06:44:04.060556+00:00",
+    "last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
+    "last_success_at": "2026-12-20T15:24:28.611714+00:00",
     "consecutive_failures": 0,
     "used_cache": false,
     "errors": [],
     "unresolved_error_count": 0,
     "content_complete": true,
     "coverage_complete": true,
-    "pages_fetched": 2,
-    "feed_requests": 3,
-    "details_attempted": 1,
+    "pages_fetched": 1,
+    "feed_requests": 2,
+    "details_attempted": 8,
     "seen_count": 13,
     "new_count": 0,
     "stop_reason": "end_of_feed",
@@ -42,7 +42,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -1977,7 +1977,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-05T09:21:24.448774+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "unsupported"
     },
     "1279010586156335106": {
@@ -2001,9 +2001,9 @@
       },
       "feed_hash": "1f25f654ee759ab6a6dd8ca125b7c4fcb627c20a30e7d9ad27d694f0544598f5",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《最终幻想14:银海之天舟》性能测试工具现已发布!\n您可以一边欣赏全新冒险舞台“第四世界”的风景、人们的日常生活,以及与维斯纳等伙伴并肩作战的场景,一边测试Windows PC的性能并获取性能评分。\n此外,您还可以通过本工具抢先体验将在8.0版本中更新的角色创建功能!\n通过性能测试工具,抢先感受《银海之天舟》的世界吧!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396294☆",
@@ -2020,7 +2020,7 @@
         ]
       },
       "content_hash": "795dd29815d116a062f01ffef345bf14c4820f8d1b14e009bfcee484efc5cd32",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "1f25f654ee759ab6a6dd8ca125b7c4fcb627c20a30e7d9ad27d694f0544598f5"
@@ -2046,9 +2046,9 @@
       },
       "feed_hash": "c718a6694b8041441314a4f3416943430edbb2c25508dd0ea3426c80f4e8bc51",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14##FF14#《艾欧泽亚风尚·FF14纪念刊》大雪特辑!\n寒云散,雪初霁,天澄明。晨起开门雪满山,雪晴云淡日光寒——日光寒而山色明,行过风雪的人方知,最辽阔的风景总在雪停之后。",
@@ -2063,7 +2063,7 @@
         ]
       },
       "content_hash": "067f3adc91138cd63f9ea8abd1754ae8bb0754967f42dec1c922613a717601ff",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "c718a6694b8041441314a4f3416943430edbb2c25508dd0ea3426c80f4e8bc51"
@@ -2083,7 +2083,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "unsupported"
     },
     "1279370641822187557": {
@@ -2119,9 +2119,9 @@
       },
       "feed_hash": "3b084ffd289de2002e517cace2b045736795d40aee72e777e6eda169e954cfbc",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 12/26-12/27 最终幻想14参展上海CP33\n最终幻想14将于12月26日-12月27日参展上海CP33,拍照集赞得热舞绿光眼镜;Coser到场领狂热糖潮亚克力卡套以及强敌挑战赛等趣味活动等待各位冒险者的参与。此次也将设有周边贩售区供大家选购精美周边!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396329☆ \n☆强敌挑战赛抽选报名:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396326☆",
@@ -2151,7 +2151,7 @@
         ]
       },
       "content_hash": "3a55571f651263c2714ba58b227a6b3601bca1c3278b14198982da4bdbd569cb",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 1,
       "detail_feed_hash": "3b084ffd289de2002e517cace2b045736795d40aee72e777e6eda169e954cfbc",
@@ -2210,9 +2210,9 @@
       },
       "feed_hash": "e53c3fedcaae604ddaad15aa8af59742d899d4239c7442bdc8e9f2b6f525b56f",
       "first_seen_at": "2026-12-10T00:18:21.737109+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 最终幻想14 ×支付宝全端动态皮肤现已上线!\n9位熟悉的伙伴化身主题皮肤,将冒险记忆延伸至每一次日常互动。即刻打开支付宝app,搜索“最终幻想14”,让每一次打开支付宝,都能遇见熟悉的伙伴。",
@@ -2226,7 +2226,7 @@
         ]
       },
       "content_hash": "4d6cb77273776309a16d4975a7ecfafa27574cbc9fbe35e87136ac1bd345c129",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 1,
       "detail_feed_hash": "e53c3fedcaae604ddaad15aa8af59742d899d4239c7442bdc8e9f2b6f525b56f",
@@ -2270,9 +2270,9 @@
       },
       "feed_hash": "d11ccffcb3e5f2048eca7907540c983dc67cc9fda087b1aa0d28ee62aaeaa2f8",
       "first_seen_at": "2026-12-10T11:52:29.880616+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 【季节活动】星芒节与承载友情的雪橇\n向星神献上祈祷的节日「星芒节」即将到来。各个主城以及居民区将装饰得晶光闪闪,等待各位冒险者的到来!快去找米·凯特露天剧场的阿姆·加兰基了解详情吧!\n※季节活动开启后,可能部分地图或副本短期内体验人数较多,会发生前方区域繁忙或是副本需要预约的情况,请您稍后再次尝试。季节活动会持续开放一段时间,请冒险者们有序进行。\n☆活动时间:2026年12月17日16:00 ~ 2026年12月31日22:59☆\n☆活动专题:https://actff1.web.sdo.com/project/20261208Starlight_Celebration/dwzvq176l1ta/index.html☆",
@@ -2287,7 +2287,7 @@
         ]
       },
       "content_hash": "3425d9ab0bd0fc99f0d3a4807974a2b2bad46f3adc36b34c7186554d214d036a",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "d11ccffcb3e5f2048eca7907540c983dc67cc9fda087b1aa0d28ee62aaeaa2f8"
@@ -2315,9 +2315,9 @@
       },
       "feed_hash": "f837b99dfbf9f2c2a968ea3cf30641dd4465551d4f5f34ee0c9df0edda7f69b6",
       "first_seen_at": "2026-12-12T02:45:27.191212+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 「幻想巡游!寻迹艾欧泽亚」近期活动一览!\n随着大区自由匹配功能的开启,「超域幻想」也将以全新的名称「幻想巡游」与各位冒险者见面!\n从别具一格的主题乐园,到精彩纷呈的音乐会、舞台剧,艾欧泽亚的大地上还有许多由冒险者们创造的精彩故事等待着大家发现!\n欢迎各位冒险者前去游玩,尽情探索属于你们的幻想世界吧!\n温馨提醒:活动举办期间可能会出现部分地图区域人员较多、无法正常进入等情况,请酌情前往~\n(以上活动均由玩家群体自行组织,官方仅作推荐。对于活动现场可能出现的各类情况,敬请各位冒险者理解并自行留意相关风险,感谢各位冒险者的支持。)\n※如果您正在筹备音乐会/花街巡游/主题乐园/大型舞台剧演出等大型玩家活动,那就快快报名申请加入计划吧!\n我们将定期挑选合适的活动,给予官方宣传支持,包括但不限于官方平台转发、官方活动宣传图制作等~各位正在筹备活动的冒险者快快行动起来吧!\n☆石之家:https://ff14risingstones.web.sdo.com/pc/index.html#/post/detail/121889\n※工作人员将每周查阅申请信息,请耐心等待回复!\n※感谢各位冒险者的大力支持!",
@@ -2334,7 +2334,7 @@
         ]
       },
       "content_hash": "6f1d1ab7f50726808716a0d0efe2f4b305cd747ed29c5d0b5ec77745bf8a002e",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "f837b99dfbf9f2c2a968ea3cf30641dd4465551d4f5f34ee0c9df0edda7f69b6"
@@ -2360,9 +2360,9 @@
       },
       "feed_hash": "531bcbcbeba017241b39f86cbaa1456582f60241779131a17cc4abe5e183f66a",
       "first_seen_at": "2026-12-16T12:37:32.842641+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 石之家「冒险点评」&「防剧透保护」新功能上线!\n为了提升各位冒险者的社区交流体验,石之家现已上线「冒险点评」&「防剧透保护」两大新功能。欢迎大家体验试用!新功能目前处于开放测试期,后续我们将根据冒险者们的需求持续迭代升级。如果您在使用过程中发现了任何问题,或者有任何建议和期望,欢迎在石之家意见收集帖中留言告诉我们。\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396739☆",
@@ -2379,7 +2379,7 @@
         ]
       },
       "content_hash": "ca602584e9d4816510a2d95b5f64980c72db7193f81f3dfdab7239f8505f515c",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "531bcbcbeba017241b39f86cbaa1456582f60241779131a17cc4abe5e183f66a"
@@ -2406,9 +2406,9 @@
       },
       "feed_hash": "e36d9b9fa2d282f3258e947c20b6384dd8090fc10082f382408b4521bf764f1b",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-19T15:07:11.403591+00:00",
+      "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 道具商城现已上架:往年星芒节道具\n同时,我们还为冒险者准备了6张面值1500点券的往年星芒节道具专属优惠券,快趁此机会将曾经心心念念的那个道具收入囊中吧!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396777☆\n☆道具商城:https://qu.sdo.com/game/1☆ \n☆专属优惠券派送☆ \nX81B",
@@ -2426,7 +2426,7 @@
         ]
       },
       "content_hash": "4b0026fbc9f78e67599354d6a6516afab3eab74ab4710a538e83cff5f9526e4b",
-      "last_success_at": "2026-12-19T15:07:11.403591+00:00",
+      "last_success_at": "2026-12-20T15:24:28.611714+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "e36d9b9fa2d282f3258e947c20b6384dd8090fc10082f382408b4521bf764f1b"
@@ -2446,7 +2446,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "unsupported"
     },
     "1283104162373959732": {
@@ -2470,7 +2470,7 @@
       },
       "feed_hash": "0d1fe6e639a070b7b0bc9333a891a6e355b1f0629bc398b928975e937e2b6872",
       "first_seen_at": "2026-12-18T15:54:39.569918+00:00",
-      "last_seen_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T06:44:04.060556+00:00",
       "content": {

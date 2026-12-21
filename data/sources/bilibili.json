@@ -4,8 +4,8 @@
   "status": {
     "outcome": "ok",
     "request_outcome": "ok",
-    "last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
-    "last_success_at": "2026-12-20T15:24:28.611714+00:00",
+    "last_attempt_at": "2026-12-21T07:29:44.675609+00:00",
+    "last_success_at": "2026-12-21T07:29:44.675609+00:00",
     "consecutive_failures": 0,
     "used_cache": false,
     "errors": [],
@@ -14,7 +14,7 @@
     "coverage_complete": true,
     "pages_fetched": 1,
     "feed_requests": 2,
-    "details_attempted": 8,
+    "details_attempted": 1,
     "seen_count": 13,
     "new_count": 0,
     "stop_reason": "end_of_feed",
@@ -42,7 +42,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -1977,7 +1977,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-05T09:21:24.448774+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "unsupported"
     },
     "1279010586156335106": {
@@ -2001,7 +2001,7 @@
       },
       "feed_hash": "1f25f654ee759ab6a6dd8ca125b7c4fcb627c20a30e7d9ad27d694f0544598f5",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2046,7 +2046,7 @@
       },
       "feed_hash": "c718a6694b8041441314a4f3416943430edbb2c25508dd0ea3426c80f4e8bc51",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2083,7 +2083,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "unsupported"
     },
     "1279370641822187557": {
@@ -2119,7 +2119,7 @@
       },
       "feed_hash": "3b084ffd289de2002e517cace2b045736795d40aee72e777e6eda169e954cfbc",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2210,7 +2210,7 @@
       },
       "feed_hash": "e53c3fedcaae604ddaad15aa8af59742d899d4239c7442bdc8e9f2b6f525b56f",
       "first_seen_at": "2026-12-10T00:18:21.737109+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2270,7 +2270,7 @@
       },
       "feed_hash": "d11ccffcb3e5f2048eca7907540c983dc67cc9fda087b1aa0d28ee62aaeaa2f8",
       "first_seen_at": "2026-12-10T11:52:29.880616+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2315,7 +2315,7 @@
       },
       "feed_hash": "f837b99dfbf9f2c2a968ea3cf30641dd4465551d4f5f34ee0c9df0edda7f69b6",
       "first_seen_at": "2026-12-12T02:45:27.191212+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2360,7 +2360,7 @@
       },
       "feed_hash": "531bcbcbeba017241b39f86cbaa1456582f60241779131a17cc4abe5e183f66a",
       "first_seen_at": "2026-12-16T12:37:32.842641+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2406,7 +2406,7 @@
       },
       "feed_hash": "e36d9b9fa2d282f3258e947c20b6384dd8090fc10082f382408b4521bf764f1b",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-20T15:24:28.611714+00:00",
       "content": {
@@ -2446,7 +2446,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "unsupported"
     },
     "1283104162373959732": {
@@ -2470,9 +2470,9 @@
       },
       "feed_hash": "0d1fe6e639a070b7b0bc9333a891a6e355b1f0629bc398b928975e937e2b6872",
       "first_seen_at": "2026-12-18T15:54:39.569918+00:00",
-      "last_seen_at": "2026-12-20T15:24:28.611714+00:00",
+      "last_seen_at": "2026-12-21T07:29:44.675609+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-20T06:44:04.060556+00:00",
+      "detail_last_attempt_at": "2026-12-21T07:29:44.675609+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《银海之天舟》性能测试软件截图活动现已开启!\n活动期间,截取性能测试工具的角色创建界面或性能得分画面,在B站等平台发布截图,发布完成后至官方企微进行报名后,我们将会在符合条件的用户中抽取2,500名用户获得虚拟道具奖励!尽情体验自由度更高的颜色选择和丰富多样的自定义选项,踊跃报名参与活动吧!\n☆活动时间:即日起至2027年1月11日22:59☆ \n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396749☆",
@@ -2489,7 +2489,7 @@
         ]
       },
       "content_hash": "1ff59ca63b32e4acd26bfae2611f4dd547ed94f169686216845169152c95a6fd",
-      "last_success_at": "2026-12-20T06:44:04.060556+00:00",
+      "last_success_at": "2026-12-21T07:29:44.675609+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "0d1fe6e639a070b7b0bc9333a891a6e355b1f0629bc398b928975e937e2b6872"

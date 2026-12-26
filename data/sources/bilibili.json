@@ -4,8 +4,8 @@
   "status": {
     "outcome": "ok",
     "request_outcome": "ok",
-    "last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
-    "last_success_at": "2026-12-25T16:45:51.265033+00:00",
+    "last_attempt_at": "2026-12-26T07:28:48.363479+00:00",
+    "last_success_at": "2026-12-26T07:28:48.363479+00:00",
     "consecutive_failures": 0,
     "used_cache": false,
     "errors": [],
@@ -14,9 +14,9 @@
     "coverage_complete": true,
     "pages_fetched": 2,
     "feed_requests": 2,
-    "details_attempted": 10,
-    "seen_count": 25,
-    "new_count": 1,
+    "details_attempted": 1,
+    "seen_count": 26,
+    "new_count": 2,
     "stop_reason": "known_overlap",
     "scan_incomplete": false,
     "scan_backlog": 0,
@@ -42,7 +42,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -66,7 +66,7 @@
       },
       "feed_hash": "412c8a7d4561c622d27bf3b4c28ddfe42a0aaeb1db1dfe8d69fa847629823fa5",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -111,7 +111,7 @@
       },
       "feed_hash": "1386a1318e1491dd25eca3ad108bdaa978a0e9d412ab5de471950fa1034a8002",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -157,7 +157,7 @@
       },
       "feed_hash": "5427a626a825930ad1e81c7d128ba07226d78ee8cc180398059bf519d94fbcf4",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -1822,7 +1822,7 @@
       },
       "feed_hash": "e34f91c7a2f280c48fdf4cb4340e06cb0aad72436c5e1ad3aa9aef5f57293fcd",
       "first_seen_at": "2026-12-01T17:37:46.713369+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -1871,7 +1871,7 @@
       },
       "feed_hash": "2ddc67bf0699ff09b4930197a4006149be0fe622c5fc283b4b58eb5073251854",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -1912,7 +1912,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "unsupported"
     },
     "1277905787370340356": {
@@ -1937,7 +1937,7 @@
       },
       "feed_hash": "626cc9e619b06d8aa9f8d99cf07646efb41f3af3ba221eab04bb4e895e2d10dd",
       "first_seen_at": "2026-12-04T18:16:41.123859+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -1977,7 +1977,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-05T09:21:24.448774+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "unsupported"
     },
     "1279010586156335106": {
@@ -2001,7 +2001,7 @@
       },
       "feed_hash": "1f25f654ee759ab6a6dd8ca125b7c4fcb627c20a30e7d9ad27d694f0544598f5",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -2046,7 +2046,7 @@
       },
       "feed_hash": "c718a6694b8041441314a4f3416943430edbb2c25508dd0ea3426c80f4e8bc51",
       "first_seen_at": "2026-12-07T23:10:35.692399+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -2083,7 +2083,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "unsupported"
     },
     "1279370641822187557": {
@@ -2119,7 +2119,7 @@
       },
       "feed_hash": "3b084ffd289de2002e517cace2b045736795d40aee72e777e6eda169e954cfbc",
       "first_seen_at": "2026-12-08T21:31:19.126028+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2210,7 +2210,7 @@
       },
       "feed_hash": "e53c3fedcaae604ddaad15aa8af59742d899d4239c7442bdc8e9f2b6f525b56f",
       "first_seen_at": "2026-12-10T00:18:21.737109+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2270,7 +2270,7 @@
       },
       "feed_hash": "d11ccffcb3e5f2048eca7907540c983dc67cc9fda087b1aa0d28ee62aaeaa2f8",
       "first_seen_at": "2026-12-10T11:52:29.880616+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2315,7 +2315,7 @@
       },
       "feed_hash": "f837b99dfbf9f2c2a968ea3cf30641dd4465551d4f5f34ee0c9df0edda7f69b6",
       "first_seen_at": "2026-12-12T02:45:27.191212+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2360,7 +2360,7 @@
       },
       "feed_hash": "531bcbcbeba017241b39f86cbaa1456582f60241779131a17cc4abe5e183f66a",
       "first_seen_at": "2026-12-16T12:37:32.842641+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2406,7 +2406,7 @@
       },
       "feed_hash": "e36d9b9fa2d282f3258e947c20b6384dd8090fc10082f382408b4521bf764f1b",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2446,7 +2446,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "unsupported"
     },
     "1283104162373959732": {
@@ -2470,7 +2470,7 @@
       },
       "feed_hash": "0d1fe6e639a070b7b0bc9333a891a6e355b1f0629bc398b928975e937e2b6872",
       "first_seen_at": "2026-12-18T15:54:39.569918+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2515,7 +2515,7 @@
       },
       "feed_hash": "40bf553667a667b78cb492713a06847fb1ed9a65b3e4ffba70f35d716bb32a85",
       "first_seen_at": "2026-12-22T07:40:46.698315+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2558,7 +2558,7 @@
       },
       "feed_hash": "26feaf192b3251e17b57366d04a63b66c6c358c944dba8ea31197b9d62c279cb",
       "first_seen_at": "2026-12-24T07:35:21.117789+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T07:48:12.810732+00:00",
       "content": {
@@ -2595,7 +2595,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-24T07:35:21.117789+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "unsupported"
     },
     "1285704438675144724": {
@@ -2619,7 +2619,7 @@
       },
       "feed_hash": "3be60cbccb910c21477c8d23445c4ba5aa48e0a3cad2ab4295ca4b3933520780",
       "first_seen_at": "2026-12-25T16:45:51.265033+00:00",
-      "last_seen_at": "2026-12-25T16:45:51.265033+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-25T16:45:51.265033+00:00",
       "content": {
@@ -2642,6 +2642,83 @@
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "3be60cbccb910c21477c8d23445c4ba5aa48e0a3cad2ab4295ca4b3933520780"
+    },
+    "1285979454044110852": {
+      "id": "1285979454044110852",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_LIVE_RCMD",
+      "published_at": "2026-12-26T02:57:04+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1285979454044110852",
+      "feed": {
+        "text": "",
+        "title": "",
+        "images": [],
+        "links": []
+      },
+      "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
+      "first_seen_at": "2026-12-26T07:28:48.363479+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
+      "content_state": "unsupported"
+    },
+    "1285946889598926867": {
+      "id": "1285946889598926867",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_DRAW",
+      "published_at": "2026-12-26T00:50:42+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1285946889598926867",
+      "feed": {
+        "text": "#最终幻想14##FF14# 上海CP33现场速报!\n\n最终幻想14展台已准备就绪,先来看看现场的情况吧!\n\n现场参与拍照集赞活动即可获得热舞绿光眼镜,身着FF14主题Cos服装的冒险者还可领取狂热糖潮亚克力卡套!此外,还有强敌挑战赛、周边贩售区及海德林咖啡餐厅的限定周边等着大家!\n\n12月26日-12月27日,我们在上海国家会展中心6.1馆【CPS32】等你哦!\n\n☆活动详情:http://t.cn/AXHjfs9K ☆",
+        "title": "",
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/1d486d874425d6b4b455f252fd8840716655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/7f5af4350f62fc2a2a7532353a69facd6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/bc556e0f58206bdc23c808f96e195ed76655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/8556f88334a0c199bc4f59c85c0e3aed6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/ea4592a289d01fcc6fc22e9102b8562d6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/c623d91bbbd396f7033e2572f0c1a9cd6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/88b477b59dd236f549ddca62d851e2da6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/0e2655e403363910c15f894bee5ece196655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/4b8824dd2f77b1259569a009692236476655514.jpg"
+        ],
+        "links": [
+          "http://t.cn/AXHjfs9K",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ]
+      },
+      "feed_hash": "9fcf23ab93a2bec744ee9f80260e35caa3d0e59b4290ee67f03be98c60563933",
+      "first_seen_at": "2026-12-26T07:28:48.363479+00:00",
+      "last_seen_at": "2026-12-26T07:28:48.363479+00:00",
+      "content_state": "complete",
+      "detail_last_attempt_at": "2026-12-26T07:28:48.363479+00:00",
+      "content": {
+        "title": "",
+        "text": "#最终幻想14##FF14# 上海CP33现场速报!\n\n最终幻想14展台已准备就绪,先来看看现场的情况吧!\n\n现场参与拍照集赞活动即可获得热舞绿光眼镜,身着FF14主题Cos服装的冒险者还可领取狂热糖潮亚克力卡套!此外,还有强敌挑战赛、周边贩售区及海德林咖啡餐厅的限定周边等着大家!\n\n12月26日-12月27日,我们在上海国家会展中心6.1馆【CPS32】等你哦!\n\n☆活动详情:http://t.cn/AXHjfs9K ☆",
+        "links": [
+          "http://t.cn/AXHjfs9K",
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ],
+        "official_news_ids": [],
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/1d486d874425d6b4b455f252fd8840716655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/7f5af4350f62fc2a2a7532353a69facd6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/bc556e0f58206bdc23c808f96e195ed76655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/8556f88334a0c199bc4f59c85c0e3aed6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/ea4592a289d01fcc6fc22e9102b8562d6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/c623d91bbbd396f7033e2572f0c1a9cd6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/88b477b59dd236f549ddca62d851e2da6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/0e2655e403363910c15f894bee5ece196655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/4b8824dd2f77b1259569a009692236476655514.jpg"
+        ]
+      },
+      "content_hash": "853cfb64869331451b4a86c01db12c3e24fe07b76e39bec25ccc822cfd71063f",
+      "last_success_at": "2026-12-26T07:28:48.363479+00:00",
+      "detail_error": null,
+      "revision_count": 0,
+      "detail_feed_hash": "9fcf23ab93a2bec744ee9f80260e35caa3d0e59b4290ee67f03be98c60563933"
     }
   },
   "scan_queue": []

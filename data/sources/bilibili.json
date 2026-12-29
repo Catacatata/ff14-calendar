@@ -4,9 +4,9 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-29T08:32:36.313632+00:00",
+    "last_attempt_at": "2026-12-29T17:29:16.358306+00:00",
     "last_success_at": "2026-12-26T07:28:48.363479+00:00",
-    "consecutive_failures": 6,
+    "consecutive_failures": 7,
     "used_cache": true,
     "errors": [
       {

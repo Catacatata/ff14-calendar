@@ -4,27 +4,11 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+    "last_attempt_at": "2026-12-31T08:08:25.749201+00:00",
     "last_success_at": "2026-12-26T07:28:48.363479+00:00",
-    "consecutive_failures": 9,
+    "consecutive_failures": 10,
     "used_cache": true,
     "errors": [
-      {
-        "stage": "feed",
-        "error_type": "SourceError",
-        "reason": "动态列表为空或结构异常，保留已有记录",
-        "diagnostic": {
-          "response_type": "object",
-          "present_fields": [
-            "items",
-            "has_more",
-            "offset"
-          ],
-          "items_type": "array",
-          "item_count": 0,
-          "has_more": false
-        }
-      },
       {
         "stage": "feed",
         "error_type": "SourceError",
@@ -46,10 +30,10 @@
     "content_complete": true,
     "coverage_complete": false,
     "pages_fetched": 1,
-    "feed_requests": 3,
-    "details_attempted": 10,
+    "feed_requests": 2,
+    "details_attempted": 0,
     "seen_count": 13,
-    "new_count": 1,
+    "new_count": 0,
     "stop_reason": "feed_error",
     "scan_incomplete": true,
     "scan_backlog": 1,
@@ -75,7 +59,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -2439,7 +2423,7 @@
       },
       "feed_hash": "e36d9b9fa2d282f3258e947c20b6384dd8090fc10082f382408b4521bf764f1b",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2479,7 +2463,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-17T15:59:09.477942+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "unsupported"
     },
     "1283104162373959732": {
@@ -2503,7 +2487,7 @@
       },
       "feed_hash": "0d1fe6e639a070b7b0bc9333a891a6e355b1f0629bc398b928975e937e2b6872",
       "first_seen_at": "2026-12-18T15:54:39.569918+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2548,7 +2532,7 @@
       },
       "feed_hash": "40bf553667a667b78cb492713a06847fb1ed9a65b3e4ffba70f35d716bb32a85",
       "first_seen_at": "2026-12-22T07:40:46.698315+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2591,7 +2575,7 @@
       },
       "feed_hash": "26feaf192b3251e17b57366d04a63b66c6c358c944dba8ea31197b9d62c279cb",
       "first_seen_at": "2026-12-24T07:35:21.117789+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2628,7 +2612,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-24T07:35:21.117789+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "unsupported"
     },
     "1285704438675144724": {
@@ -2652,7 +2636,7 @@
       },
       "feed_hash": "3be60cbccb910c21477c8d23445c4ba5aa48e0a3cad2ab4295ca4b3933520780",
       "first_seen_at": "2026-12-25T16:45:51.265033+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2723,7 +2707,7 @@
       },
       "feed_hash": "9fcf23ab93a2bec744ee9f80260e35caa3d0e59b4290ee67f03be98c60563933",
       "first_seen_at": "2026-12-26T07:28:48.363479+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2796,7 +2780,7 @@
       },
       "feed_hash": "db2caa1ecac20f5f11ed5ea06be3b9a922a54a496cd3ae12146220c690614eac",
       "first_seen_at": "2026-12-27T16:29:48.182640+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2844,7 +2828,7 @@
       },
       "feed_hash": "ea1dcbd1ababd8dc8f175da6d5dcf9579fe07a7aa0c4a48fe628b249dccfe937",
       "first_seen_at": "2026-12-28T08:25:48.391262+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2891,7 +2875,7 @@
       },
       "feed_hash": "860eca62f7a95d561a5b081c688ebdb8f61dac900de4339899a9148ef5f1bddb",
       "first_seen_at": "2026-12-28T08:25:48.391262+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -2937,7 +2921,7 @@
       },
       "feed_hash": "cf7a65d0e3ce8461a37f0e68eeadb5d77a79b02cf057e0a4caa8fb492619e57f",
       "first_seen_at": "2026-12-30T17:14:46.245535+00:00",
-      "last_seen_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
       "content_state": "complete",
       "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
       "content": {
@@ -3037,9 +3021,10 @@
         "1286350603634606118",
         "1286455233359118355",
         "1286799058372919305",
-        "1286804074894721033"
+        "1286804074894721033",
+        "1287537423338700818"
       ],
-      "started_at": "2026-12-28T20:19:51.408735+00:00"
+      "started_at": "2026-12-31T08:08:25.749201+00:00"
     }
   ]
 }

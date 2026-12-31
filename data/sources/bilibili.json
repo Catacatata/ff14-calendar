@@ -4,9 +4,9 @@
   "status": {
     "outcome": "degraded",
     "request_outcome": "degraded",
-    "last_attempt_at": "2026-12-31T08:08:25.749201+00:00",
+    "last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
     "last_success_at": "2026-12-26T07:28:48.363479+00:00",
-    "consecutive_failures": 10,
+    "consecutive_failures": 11,
     "used_cache": true,
     "errors": [
       {
@@ -28,15 +28,15 @@
     ],
     "unresolved_error_count": 0,
     "content_complete": true,
-    "coverage_complete": false,
+    "coverage_complete": true,
     "pages_fetched": 1,
     "feed_requests": 2,
-    "details_attempted": 0,
+    "details_attempted": 10,
     "seen_count": 13,
-    "new_count": 0,
+    "new_count": 2,
     "stop_reason": "feed_error",
-    "scan_incomplete": true,
-    "scan_backlog": 1,
+    "scan_incomplete": false,
+    "scan_backlog": 0,
     "coverage_scope": "since_initial_recent_window",
     "initial_history_limited": false,
     "pending_count": 0,
@@ -59,7 +59,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-11-28T07:53:06.685926+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "unsupported"
     },
     "1275361581928022049": {
@@ -2487,9 +2487,9 @@
       },
       "feed_hash": "0d1fe6e639a070b7b0bc9333a891a6e355b1f0629bc398b928975e937e2b6872",
       "first_seen_at": "2026-12-18T15:54:39.569918+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 《银海之天舟》性能测试软件截图活动现已开启!\n活动期间,截取性能测试工具的角色创建界面或性能得分画面,在B站等平台发布截图,发布完成后至官方企微进行报名后,我们将会在符合条件的用户中抽取2,500名用户获得虚拟道具奖励!尽情体验自由度更高的颜色选择和丰富多样的自定义选项,踊跃报名参与活动吧!\n☆活动时间:即日起至2027年1月11日22:59☆ \n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396749☆",
@@ -2506,7 +2506,7 @@
         ]
       },
       "content_hash": "1ff59ca63b32e4acd26bfae2611f4dd547ed94f169686216845169152c95a6fd",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "0d1fe6e639a070b7b0bc9333a891a6e355b1f0629bc398b928975e937e2b6872"
@@ -2532,9 +2532,9 @@
       },
       "feed_hash": "40bf553667a667b78cb492713a06847fb1ed9a65b3e4ffba70f35d716bb32a85",
       "first_seen_at": "2026-12-22T07:40:46.698315+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14##FF14#《艾欧泽亚风尚·FF14纪念刊》冬至特辑!\n冬至到,昼初长,寒未消。从今千万日,此日又初长——且让这长夜归来的每一缕暖光,落在冒险者们肩头未化的霜上,也落在将要抵达的远方。",
@@ -2549,7 +2549,7 @@
         ]
       },
       "content_hash": "de7dbb34be3d8b8a93e50a3d75c554962e5d2d8d2d5f0dfdc9d8e0f4b3f6e64e",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "40bf553667a667b78cb492713a06847fb1ed9a65b3e4ffba70f35d716bb32a85"
@@ -2575,9 +2575,9 @@
       },
       "feed_hash": "26feaf192b3251e17b57366d04a63b66c6c358c944dba8ea31197b9d62c279cb",
       "first_seen_at": "2026-12-24T07:35:21.117789+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 「幻想巡游!寻迹艾欧泽亚」近期活动一览!\n每一次巡游,都是一场新的邂逅! \n欢迎各位冒险者前去游玩,在艾欧泽亚的大地上尽情探索,发现更多由冒险者们创造的精彩吧! \n温馨提醒:活动举办期间可能会出现部分地图区域人员较多、无法正常进入等情况,请酌情前往~\n(以上活动均由玩家群体自行组织,官方仅作推荐。对于活动现场可能出现的各类情况,敬请各位冒险者理解并自行留意相关风险,感谢各位冒险者的支持。)\n※如果您正在筹备音乐会/花街巡游/主题乐园/大型舞台剧演出等大型玩家活动,那就快快报名申请加入计划吧!\n我们将定期挑选合适的活动,给予官方宣传支持,包括但不限于官方平台转发、官方活动宣传图制作等~各位正在筹备活动的冒险者快快行动起来吧!\n☆石之家:https://ff14risingstones.web.sdo.com/pc/index.html#/post/detail/121889\n※工作人员将每周查阅申请信息,请耐心等待回复!\n※感谢各位冒险者的大力支持!",
@@ -2592,7 +2592,7 @@
         ]
       },
       "content_hash": "9f1ecd9614f4e47d01f860eed6c54246f102a750b8bd44aab46e5ea293618f64",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "26feaf192b3251e17b57366d04a63b66c6c358c944dba8ea31197b9d62c279cb"
@@ -2612,7 +2612,7 @@
       },
       "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
       "first_seen_at": "2026-12-24T07:35:21.117789+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "unsupported"
     },
     "1285704438675144724": {
@@ -2636,9 +2636,9 @@
       },
       "feed_hash": "3be60cbccb910c21477c8d23445c4ba5aa48e0a3cad2ab4295ca4b3933520780",
       "first_seen_at": "2026-12-25T16:45:51.265033+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14#【季节活动】羊佑织梦降神节\n所谓“降神节”,就是庆贺十二神祗汇聚一堂,决定下一任主神的日子。以这个节日为起点,新主神守护下的新一轮季节循环即将开始。今年的“降神节”会有怎样的有趣逸闻等待着冒险者去发现呢?快去找利姆萨·罗敏萨上层甲板的未奉行了解详情吧。\n※季节活动开启后,可能部分地图或副本短期内体验人数较多,会发生前方区域繁忙或是副本需要预约的情况,请您稍后再次尝试。季节活动会持续开放一段时间,请冒险者们有序进行。\n☆活动时间:2026年12月31日23:00~2027年1月18日22:59☆\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396965☆",
@@ -2655,7 +2655,7 @@
         ]
       },
       "content_hash": "42a2feaa5cfdf376f079fa270739a54157bab7daa6c747b81b88a318d3fd3738",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "3be60cbccb910c21477c8d23445c4ba5aa48e0a3cad2ab4295ca4b3933520780"
@@ -2707,9 +2707,9 @@
       },
       "feed_hash": "9fcf23ab93a2bec744ee9f80260e35caa3d0e59b4290ee67f03be98c60563933",
       "first_seen_at": "2026-12-26T07:28:48.363479+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14##FF14# 上海CP33现场速报!\n\n最终幻想14展台已准备就绪,先来看看现场的情况吧!\n\n现场参与拍照集赞活动即可获得热舞绿光眼镜,身着FF14主题Cos服装的冒险者还可领取狂热糖潮亚克力卡套!此外,还有强敌挑战赛、周边贩售区及海德林咖啡餐厅的限定周边等着大家!\n\n12月26日-12月27日,我们在上海国家会展中心6.1馆【CPS32】等你哦!\n\n☆活动详情:http://t.cn/AXHjfs9K ☆",
@@ -2732,7 +2732,7 @@
         ]
       },
       "content_hash": "853cfb64869331451b4a86c01db12c3e24fe07b76e39bec25ccc822cfd71063f",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "9fcf23ab93a2bec744ee9f80260e35caa3d0e59b4290ee67f03be98c60563933"
@@ -2780,9 +2780,9 @@
       },
       "feed_hash": "db2caa1ecac20f5f11ed5ea06be3b9a922a54a496cd3ae12146220c690614eac",
       "first_seen_at": "2026-12-27T16:29:48.182640+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14##FF14# 为期两天的上海CP33圆满结束啦!\n感谢这两天来到最终幻想14展台的各位冒险者!返程途中请注意安全,我们艾欧泽亚见!",
@@ -2801,7 +2801,7 @@
         ]
       },
       "content_hash": "56a7a63abe898dc5bd0db9a5872d9614295a8e775a31ad47ac3416e40ee2c151",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "db2caa1ecac20f5f11ed5ea06be3b9a922a54a496cd3ae12146220c690614eac"
@@ -2828,9 +2828,9 @@
       },
       "feed_hash": "ea1dcbd1ababd8dc8f175da6d5dcf9579fe07a7aa0c4a48fe628b249dccfe937",
       "first_seen_at": "2026-12-28T08:25:48.391262+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 道具商城现已上架:往年降神节道具\n同时,我们还为冒险者准备了6张面值1500点券的往年降神节道具专属优惠券,快趁此机会将曾经心心念念的那个道具收入囊中吧!\n☆查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/397200☆\n☆道具商城:https://qu.sdo.com/game/1☆ \n☆专属优惠券派送☆ \nL47D",
@@ -2848,7 +2848,7 @@
         ]
       },
       "content_hash": "bd25ee31527f141aa5273d412a9f10ce1800324667a4723f27d322b9615c6a7e",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "ea1dcbd1ababd8dc8f175da6d5dcf9579fe07a7aa0c4a48fe628b249dccfe937"
@@ -2875,9 +2875,9 @@
       },
       "feed_hash": "860eca62f7a95d561a5b081c688ebdb8f61dac900de4339899a9148ef5f1bddb",
       "first_seen_at": "2026-12-28T08:25:48.391262+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 第95期制作人来信转播 1月8日/9日上演!\n第95期制作人来信将于2027年1月8日以及1月9日举办。本期制作人来信将邀请FFXIV的战斗系统设计师玉置辉作为嘉宾,为各位冒险者详细介绍《银海之天舟》中战斗特职系统的改动,以及全新追加的“进化模式”!本次制作人来信将分为前篇和后篇两天进行,我们也将为大家带来同步转播。查看新闻:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/397191\n☆直播时间☆\n前篇:北京时间 2027年1月8日 18:00~\n后篇:北京时间 2027年1月9日 17:00~\n☆直播地址:网页链接☆",
@@ -2895,7 +2895,7 @@
         ]
       },
       "content_hash": "32edbbb0528fb0f051ec6415ce24d45e004a1a60b6005f9c798de67c87bb8b94",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "860eca62f7a95d561a5b081c688ebdb8f61dac900de4339899a9148ef5f1bddb"
@@ -2921,9 +2921,9 @@
       },
       "feed_hash": "cf7a65d0e3ce8461a37f0e68eeadb5d77a79b02cf057e0a4caa8fb492619e57f",
       "first_seen_at": "2026-12-30T17:14:46.245535+00:00",
-      "last_seen_at": "2026-12-31T08:08:25.749201+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
       "content_state": "complete",
-      "detail_last_attempt_at": "2026-12-30T17:14:46.245535+00:00",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
       "content": {
         "title": "",
         "text": "#最终幻想14# #FF14# 「幻想巡游!寻迹艾欧泽亚」近期活动一览!\n每一次巡游,都是一场新的邂逅!\n欢迎各位冒险者前去游玩,在艾欧泽亚的大地上尽情探索,发现更多由冒险者们创造的精彩吧!\n温馨提醒:活动举办期间可能会出现部分地图区域人员较多、无法正常进入等情况,请酌情前往~\n(以上活动均由玩家群体自行组织,官方仅作推荐。对于活动现场可能出现的各类情况,敬请各位冒险者理解并自行留意相关风险,感谢各位冒险者的支持。)\n※如果您正在筹备音乐会/花街巡游/主题乐园/大型舞台剧演出等大型玩家活动,那就快快报名申请加入计划吧!\n我们将定期挑选合适的活动,给予官方宣传支持,包括但不限于官方平台转发、官方活动宣传图制作等~各位正在筹备活动的冒险者快快行动起来吧!\n☆石之家:https://ff14risingstones.web.sdo.com/pc/index.html#/post/detail/121889\n※工作人员将每周查阅申请信息,请耐心等待回复!\n※感谢各位冒险者的大力支持!",
@@ -2938,93 +2938,76 @@
         ]
       },
       "content_hash": "18778faaed6a149d7d63afc94cfe6e92e984d43824b46241c1b749d8aa0a9447",
-      "last_success_at": "2026-12-30T17:14:46.245535+00:00",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
       "detail_error": null,
       "revision_count": 0,
       "detail_feed_hash": "cf7a65d0e3ce8461a37f0e68eeadb5d77a79b02cf057e0a4caa8fb492619e57f"
+    },
+    "1288036642456600578": {
+      "id": "1288036642456600578",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_DRAW",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1288036642456600578",
+      "feed": {
+        "text": "#最终幻想14# #FF14# FFXIV新年问候(2027年)",
+        "title": "",
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/d732823f21ddbae624896a3098dac17f6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/71fe1a415b58ae80f1abbbaafedfe8c16655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/62d345eeabd73fa94f9dfb1255c7a1606655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/8979bfec5d999bb91a80dbbb8323bb7e6655514.jpg"
+        ],
+        "links": [
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ]
+      },
+      "feed_hash": "2823e6a956f239bf766dae32edc096f7c33fbcecf33293caca5670d9a1f916ec",
+      "first_seen_at": "2026-12-31T17:27:23.550963+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
+      "content_state": "complete",
+      "detail_last_attempt_at": "2026-12-31T17:27:23.550963+00:00",
+      "content": {
+        "title": "",
+        "text": "#最终幻想14# #FF14# FFXIV新年问候(2027年)",
+        "links": [
+          "https://search.bilibili.com/all?keyword=%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B314",
+          "https://search.bilibili.com/all?keyword=FF14"
+        ],
+        "official_news_ids": [],
+        "images": [
+          "http://i0.hdslb.com/bfs/new_dyn/d732823f21ddbae624896a3098dac17f6655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/71fe1a415b58ae80f1abbbaafedfe8c16655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/62d345eeabd73fa94f9dfb1255c7a1606655514.jpg",
+          "http://i0.hdslb.com/bfs/new_dyn/8979bfec5d999bb91a80dbbb8323bb7e6655514.jpg"
+        ]
+      },
+      "content_hash": "34bb438ba0cd450a2c25775197984a3467f62350723145daea19e9e826efcc4d",
+      "last_success_at": "2026-12-31T17:27:23.550963+00:00",
+      "detail_error": null,
+      "revision_count": 0,
+      "detail_feed_hash": "2823e6a956f239bf766dae32edc096f7c33fbcecf33293caca5670d9a1f916ec"
+    },
+    "1288022471220396033": {
+      "id": "1288022471220396033",
+      "author_uid": "6655514",
+      "dynamic_type": "DYNAMIC_TYPE_AV",
+      "published_at": "2026-12-31T15:05:01+00:00",
+      "is_pinned": false,
+      "url": "https://t.bilibili.com/1288022471220396033",
+      "feed": {
+        "text": "",
+        "title": "",
+        "images": [],
+        "links": []
+      },
+      "feed_hash": "779a645597cd262d67b7fd66405ae982e18f94d7100ee907e41e69feed73eeeb",
+      "first_seen_at": "2026-12-31T17:27:23.550963+00:00",
+      "last_seen_at": "2026-12-31T17:27:23.550963+00:00",
+      "content_state": "unsupported"
     }
   },
-  "scan_queue": [
-    {
-      "offset": "",
-      "boundary_ids": [
-        "1264885456619700246",
-        "1265190734297825303",
-        "1265193624826544152",
-        "1265194187412733971",
-        "1265195909710348304",
-        "1265201879692869640",
-        "1265207647833948161",
-        "1265208270604206102",
-        "1265210323613253651",
-        "1265210448204005393",
-        "1265210929248731136",
-        "1265211646448500770",
-        "1265212831865765893",
-        "1265213330115526661",
-        "1265214923560976387",
-        "1265216199165214757",
-        "1265216478324457489",
-        "1265218582839558149",
-        "1265218952229814277",
-        "1265219274359701540",
-        "1265219587858759696",
-        "1265221804078661636",
-        "1265223754006396951",
-        "1265252710678003712",
-        "1265345456181870597",
-        "1265358298128842769",
-        "1266023013023744000",
-        "1266784034002829316",
-        "1266789321112813576",
-        "1266791846553583656",
-        "1267101260311429200",
-        "1267167544501862451",
-        "1267534334754029605",
-        "1267543319816175635",
-        "1268121688695898119",
-        "1268911490237202441",
-        "1269362298601865237",
-        "1269447085541818368",
-        "1271215753052291081",
-        "1271221491128598553",
-        "1271222882734702616",
-        "1271245147819999440",
-        "1271572570361036824",
-        "1271609580116246536",
-        "1273409701834391558",
-        "1273813439445204998",
-        "1274198612158447624",
-        "1275361581928022049",
-        "1276794086633766917",
-        "1277905787370340356",
-        "1277943832228397057",
-        "1277988409665650708",
-        "1278234863509438480",
-        "1278975979451056148",
-        "1279010586156335106",
-        "1279370641822187557",
-        "1279411147680776198",
-        "1279765886208573477",
-        "1280124580399153188",
-        "1280475208644296737",
-        "1282330484150370309",
-        "1282718358373924897",
-        "1282720827998994449",
-        "1283104162373959732",
-        "1284542257071915014",
-        "1284913348668817529",
-        "1285299889301880840",
-        "1285704438675144724",
-        "1285946889598926867",
-        "1285979454044110852",
-        "1286350603634606118",
-        "1286455233359118355",
-        "1286799058372919305",
-        "1286804074894721033",
-        "1287537423338700818"
-      ],
-      "started_at": "2026-12-31T08:08:25.749201+00:00"
-    }
-  ]
+  "scan_queue": []
 }

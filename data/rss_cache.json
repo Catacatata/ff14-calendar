@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T09:35:23.545344+00:00",
+  "fetched_at": "2027-01-01T01:01:08.209273+00:00",
   "items": [
     {
       "title": "【季节活动】新生庆典与音乐的轨迹",
@@ -4127,6 +4127,18 @@
       "image": "https://fu5.web.sdo.com/10036/202612/17985331939928.jpg",
       "description": "彩虹客服接待部元旦期间营业时间调整公告",
       "published": "2026-12-29T16:34:50+08:00",
+      "source": "official-news"
+    },
+    {
+      "title": "来自吉田直树的新年问候",
+      "link": "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/397415",
+      "links": [
+        "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/397415",
+        "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/397415"
+      ],
+      "image": "https://fu5.web.sdo.com/10036/202612/17986883074998.jpg",
+      "description": "来自制作人兼导演吉田直树的新年问候",
+      "published": "2026-12-31T23:59:59+08:00",
       "source": "official-news"
     }
   ]
